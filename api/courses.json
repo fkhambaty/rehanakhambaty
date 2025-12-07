@@ -1,0 +1,572 @@
+{
+  "institute": {
+    "name": "Rehana Khambaty",
+    "tagline": "Unlock Your Child's Mathematical Genius",
+    "description": "Transform the way your child thinks about numbers with our expert-led Abacus and Vedic Math programs.",
+    "established": 1994,
+    "contact": {
+      "phone": ["+91 9004865889"],
+      "email": ["rehankhambaty@gmail.com"],
+      "classMode": "Classes available Online & Offline",
+      "workingHours": "Monday - Saturday: 9AM - 7PM"
+    },
+    "social": {
+      "youtube": "https://www.youtube.com/@rehanakhambaty",
+      "whatsapp": "https://wa.me/919004865889"
+    },
+    "stats": {
+      "studentsCount": 1500,
+      "yearsExperience": 30,
+      "successRate": 98,
+      "competitionWinners": 50
+    }
+  },
+  "courses": {
+    "abacus": {
+      "name": "Abacus Mental Arithmetic",
+      "shortName": "Abacus",
+      "description": "Master the ancient art of mental calculation. Our structured 8-level program develops visualization skills and lightning-fast mental arithmetic.",
+      "ageGroup": "5-14 years",
+      "totalLevels": 8,
+      "benefits": [
+        "Lightning Fast Calculations",
+        "Enhanced Concentration",
+        "Better Memory",
+        "Confidence Boost",
+        "Academic Excellence",
+        "Whole Brain Development"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "name": "Foundation Level",
+          "subtitle": "Perfect for absolute beginners",
+          "duration": "3 months",
+          "price": 4999,
+          "currency": "INR",
+          "topics": [
+            "Introduction to the abacus and its parts",
+            "Correct finger positioning and movements",
+            "Place value understanding (units, tens)",
+            "Single digit addition (1-9)",
+            "Single digit subtraction (1-9)",
+            "Number recognition and formation",
+            "Basic combinations using small friends",
+            "Mental image formation basics"
+          ],
+          "skills": [
+            "Enhanced concentration and focus",
+            "Improved hand-eye coordination",
+            "Basic mental calculation ability",
+            "Number familiarity and confidence",
+            "Visual memory development",
+            "Listening skills improvement"
+          ],
+          "includes": [
+            "Physical Abacus kit",
+            "Workbooks and practice sheets",
+            "Weekly online practice tests",
+            "Certificate upon completion"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Elementary Level",
+          "subtitle": "Building speed and confidence",
+          "duration": "3 months",
+          "price": 5499,
+          "currency": "INR",
+          "topics": [
+            "Two-digit addition and subtraction",
+            "Simple friend combinations (making 5)",
+            "Big friend combinations (making 10)",
+            "Speed training techniques",
+            "Visual memory enhancement exercises",
+            "Mental abacus introduction",
+            "Double-digit number dictation",
+            "Flash card mental calculations"
+          ],
+          "skills": [
+            "Two-digit mental calculations",
+            "Improved processing speed",
+            "Enhanced concentration span",
+            "Better academic performance",
+            "Increased self-confidence",
+            "Visual thinking ability"
+          ],
+          "includes": [
+            "Advanced workbooks",
+            "Flash card set for practice",
+            "Online portal access",
+            "Monthly progress reports"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Intermediate Level",
+          "subtitle": "Mental calculation mastery",
+          "duration": "4 months",
+          "price": 5999,
+          "currency": "INR",
+          "topics": [
+            "Three-digit addition and subtraction",
+            "Introduction to multiplication concepts",
+            "Mixed friend formulas mastery",
+            "Mental abacus visualization",
+            "Speed enhancement drills",
+            "Competition-style problem solving",
+            "Listening calculation exercises",
+            "Triple-digit mental operations"
+          ],
+          "skills": [
+            "Three-digit instant calculations",
+            "Multiplication fundamentals",
+            "Enhanced memory retention",
+            "Faster information processing",
+            "Better exam performance",
+            "Creative problem-solving"
+          ],
+          "includes": [
+            "Premium workbook series",
+            "Practice software access",
+            "Competition mock tests",
+            "Parent counseling sessions"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Pre-Advanced Level",
+          "subtitle": "Multiplication & Division basics",
+          "duration": "4 months",
+          "price": 6499,
+          "currency": "INR",
+          "topics": [
+            "Four-digit addition and subtraction",
+            "Multiplication by single digits (2x1, 3x1)",
+            "Introduction to division on abacus",
+            "Mental multiplication techniques",
+            "Negative number concepts",
+            "Competition preparation strategies",
+            "Speed accuracy balance training",
+            "Word problem applications"
+          ],
+          "skills": [
+            "Four-digit mental calculations",
+            "Basic multiplication mastery",
+            "Division understanding",
+            "Competition readiness",
+            "Time management skills",
+            "Accuracy under pressure"
+          ],
+          "includes": [
+            "Competition prep material",
+            "Timed practice sessions",
+            "State level mock tests",
+            "Performance analytics"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Advanced Level",
+          "subtitle": "Expert calculations begin",
+          "duration": "4 months",
+          "price": 6999,
+          "currency": "INR",
+          "topics": [
+            "Five-digit addition and subtraction",
+            "Advanced multiplication (3x2, 4x2)",
+            "Division mastery techniques",
+            "Decimal number operations",
+            "Mental division training",
+            "Speed championships preparation",
+            "Complex mental visualization",
+            "Real-world math applications"
+          ],
+          "skills": [
+            "Five-digit instant math",
+            "Complete multiplication mastery",
+            "Division expertise",
+            "Decimal handling ability",
+            "National competition ready",
+            "Leadership qualities"
+          ],
+          "includes": [
+            "National competition entry",
+            "Advanced software tools",
+            "Mentor guidance sessions",
+            "Achievement certificates"
+          ]
+        },
+        {
+          "level": 6,
+          "name": "Expert Level",
+          "subtitle": "Lightning speed calculations",
+          "duration": "4 months",
+          "price": 7499,
+          "currency": "INR",
+          "topics": [
+            "Six+ digit complex operations",
+            "Square root calculations",
+            "Advanced multiplication (4x3, 5x3)",
+            "Complex word problems",
+            "Speed championship techniques",
+            "Percentage calculations",
+            "Fraction operations",
+            "Memory palace techniques"
+          ],
+          "skills": [
+            "Lightning-fast calculations",
+            "Square root mastery",
+            "Complex problem solving",
+            "National level expertise",
+            "Teaching junior students",
+            "Public speaking confidence"
+          ],
+          "includes": [
+            "National championship support",
+            "Expert mentorship",
+            "Media & showcase events",
+            "Expert certification"
+          ]
+        },
+        {
+          "level": 7,
+          "name": "Master Level",
+          "subtitle": "International competition prep",
+          "duration": "5 months",
+          "price": 7999,
+          "currency": "INR",
+          "topics": [
+            "Advanced root calculations",
+            "Cube and cube root operations",
+            "Complex percentage problems",
+            "Fraction mastery",
+            "Real-world financial math",
+            "International standard techniques",
+            "Speed under extreme pressure",
+            "Teaching methodology basics"
+          ],
+          "skills": [
+            "Master-level calculations",
+            "Real-world math application",
+            "International competition ready",
+            "Junior mentor capability",
+            "Exceptional memory skills",
+            "Stage performance ability"
+          ],
+          "includes": [
+            "International competition prep",
+            "Master trainer sessions",
+            "Showcase opportunities",
+            "Master certification"
+          ]
+        },
+        {
+          "level": 8,
+          "name": "Grand Master Level",
+          "subtitle": "Ultimate achievement",
+          "duration": "6 months",
+          "price": 8999,
+          "currency": "INR",
+          "topics": [
+            "Complete operation mastery",
+            "Instant calculations of any complexity",
+            "All advanced root techniques",
+            "Teaching methodology certification",
+            "World championship strategies",
+            "Mental math demonstrations",
+            "Custom technique development",
+            "Research-level mathematics"
+          ],
+          "skills": [
+            "Complete abacus mastery",
+            "Teaching certification",
+            "World-class performance",
+            "Create your own methods",
+            "Brand ambassador potential",
+            "Career opportunity access"
+          ],
+          "includes": [
+            "World championship support",
+            "Teacher training certificate",
+            "Franchise opportunity info",
+            "Grand Master certification"
+          ]
+        }
+      ]
+    },
+    "vedicMath": {
+      "name": "Vedic Mathematics",
+      "shortName": "Vedic Math",
+      "description": "Discover ancient Indian mathematical techniques that simplify complex calculations. Perfect for students preparing for competitive exams.",
+      "ageGroup": "10+ years",
+      "totalLevels": 6,
+      "benefits": [
+        "10x Faster Calculations",
+        "100% Mental Math",
+        "Exam Excellence",
+        "Competitive Edge",
+        "Simplified Complex Math",
+        "Ancient Wisdom"
+      ],
+      "sutras": [
+        "Ekadhikena Purvena",
+        "Nikhilam Sutra",
+        "Urdhva-Tiryak",
+        "Paravartya Yojayet",
+        "Shunyam Samya",
+        "Anurupye Shunyam",
+        "Sankalana Vyavakalanabhyam",
+        "Puranapuranabhyam",
+        "Chalana-Kalanabhyam",
+        "Yavadunam",
+        "Vyashtisamanstih",
+        "Shesanyankena",
+        "Sopantyadvayamantyam",
+        "Ekanyunena Purvena",
+        "Gunitasamuchyah",
+        "Gunakasamuchyah"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "name": "Foundation Level",
+          "subtitle": "Introduction to Vedic Sutras",
+          "duration": "2 months",
+          "price": 3999,
+          "currency": "INR",
+          "topics": [
+            "Introduction to Vedic Mathematics history",
+            "Nikhilam Sutra (all from 9, last from 10)",
+            "Fast multiplication near base 10, 100",
+            "Multiplication of numbers near each other",
+            "Quick addition and subtraction tricks",
+            "Number patterns and relationships",
+            "Complement method for subtraction",
+            "Mental math warm-up exercises"
+          ],
+          "skills": [
+            "Understanding of Vedic principles",
+            "2-digit instant multiplication",
+            "Mental calculation confidence",
+            "Pattern recognition ability",
+            "Quick thinking skills",
+            "Math anxiety reduction"
+          ],
+          "includes": [
+            "Comprehensive course workbook",
+            "Practice question bank (500+ problems)",
+            "Video tutorials access",
+            "Certificate upon completion"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Intermediate Level",
+          "subtitle": "Advanced multiplication & division",
+          "duration": "3 months",
+          "price": 4999,
+          "currency": "INR",
+          "topics": [
+            "Urdhva-Tiryak Sutra (vertically & crosswise)",
+            "General multiplication of any numbers",
+            "Squaring numbers ending in 5",
+            "Squaring numbers near 50, 100, etc.",
+            "Division by 9 and its multiples",
+            "Division using Nikhilam method",
+            "Cube calculations",
+            "Finding cube roots mentally"
+          ],
+          "skills": [
+            "3-digit multiplication mastery",
+            "Perfect square calculations",
+            "Fast division ability",
+            "Cube calculation skills",
+            "Enhanced mental math speed",
+            "Problem-solving confidence"
+          ],
+          "includes": [
+            "Advanced workbook with solutions",
+            "1000+ practice problems",
+            "Weekly online tests",
+            "Doubt clearing sessions"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Advanced Level",
+          "subtitle": "Complete Sutra mastery",
+          "duration": "3 months",
+          "price": 5999,
+          "currency": "INR",
+          "topics": [
+            "All 16 Vedic Sutras in depth",
+            "All 13 Sub-Sutras application",
+            "Fraction operations using Vedic methods",
+            "Decimal calculations shortcuts",
+            "Percentage calculation tricks",
+            "Ratio and proportion shortcuts",
+            "HCF and LCM Vedic methods",
+            "Algebraic equation shortcuts"
+          ],
+          "skills": [
+            "Complete sutra mastery",
+            "Fraction & decimal expertise",
+            "Algebra shortcut knowledge",
+            "School exam excellence",
+            "Mental calculation speed",
+            "Analytical thinking"
+          ],
+          "includes": [
+            "Complete sutra reference guide",
+            "School exam question banks",
+            "Video library access",
+            "Monthly assessments"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Expert Level",
+          "subtitle": "Higher mathematics applications",
+          "duration": "4 months",
+          "price": 6999,
+          "currency": "INR",
+          "topics": [
+            "Quadratic equation instant solutions",
+            "Simultaneous equations Vedic method",
+            "Geometry measurement shortcuts",
+            "Trigonometry value calculations",
+            "Coordinate geometry tricks",
+            "Polynomial factorization",
+            "Series and sequences shortcuts",
+            "Logarithm calculation methods"
+          ],
+          "skills": [
+            "Equation solving mastery",
+            "Geometry shortcuts knowledge",
+            "Trigonometry speed skills",
+            "Board exam preparation",
+            "Competitive exam readiness",
+            "Advanced problem-solving"
+          ],
+          "includes": [
+            "Board exam preparation kit",
+            "Previous year question analysis",
+            "One-on-one mentorship",
+            "Competitive exam samples"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Master Level",
+          "subtitle": "Competitive exam excellence",
+          "duration": "4 months",
+          "price": 7999,
+          "currency": "INR",
+          "topics": [
+            "Calculus introduction using Vedic methods",
+            "Differentiation shortcuts",
+            "Integration Vedic techniques",
+            "Complex number calculations",
+            "Competition mathematics strategies",
+            "IIT-JEE level problem solving",
+            "Olympiad preparation techniques",
+            "Speed problem solving under pressure"
+          ],
+          "skills": [
+            "Calculus fundamentals",
+            "JEE/NEET math preparation",
+            "Olympiad problem solving",
+            "Time management in exams",
+            "Accuracy under pressure",
+            "Strategic approach to tests"
+          ],
+          "includes": [
+            "JEE/NEET math shortcuts guide",
+            "Olympiad problem collections",
+            "Mock test series",
+            "Personal progress tracking"
+          ]
+        },
+        {
+          "level": 6,
+          "name": "Grand Master Level",
+          "subtitle": "Complete mastery & teaching",
+          "duration": "5 months",
+          "price": 8999,
+          "currency": "INR",
+          "topics": [
+            "Advanced calculus applications",
+            "Integration mastery shortcuts",
+            "Higher mathematics Vedic techniques",
+            "Research-level problem solving",
+            "Creating new shortcut methods",
+            "Teaching methodology training",
+            "Workshop and seminar conduct",
+            "Demonstration and presentation skills"
+          ],
+          "skills": [
+            "Complete Vedic math mastery",
+            "Teaching certification",
+            "Research capability",
+            "Public demonstration ability",
+            "Workshop conducting skills",
+            "Career opportunity access"
+          ],
+          "includes": [
+            "Vedic Math Teacher certification",
+            "Teaching resource materials",
+            "Career guidance support",
+            "Alumni network access"
+          ]
+        }
+      ]
+    }
+  },
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sunita Kapoor",
+      "relation": "Parent of Ananya, Level 6 Student",
+      "rating": 5,
+      "message": "My daughter went from hating math to winning state-level competitions! The transformation has been incredible. She now solves 5-digit additions mentally in seconds."
+    },
+    {
+      "id": 2,
+      "name": "Rajesh Mehta",
+      "relation": "Parent of Arjun, Vedic Math Graduate",
+      "rating": 5,
+      "message": "Vedic Math changed my son's approach to competitive exams. He scored 99 percentile in his entrance test. The shortcuts and techniques are game-changers!"
+    },
+    {
+      "id": 3,
+      "name": "Priya Agarwal",
+      "relation": "Parent of Vihaan, Level 4 Student",
+      "rating": 5,
+      "message": "Rehana ma'am's teaching methodology is exceptional. My 7-year-old can now multiply 3-digit numbers mentally. Best investment in my child's education!"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the ideal age to start Abacus?",
+      "answer": "The ideal age to start Abacus is between 5-7 years when children's brains are most receptive to visual learning. However, children up to 14 years can still benefit greatly from the program."
+    },
+    {
+      "question": "How long does it take to complete the full program?",
+      "answer": "The complete Abacus program (8 levels) takes approximately 3-4 years with regular practice. Vedic Math (6 levels) can be completed in 2-2.5 years. The duration depends on the student's dedication and practice."
+    },
+    {
+      "question": "Do you offer online classes?",
+      "answer": "Yes! We offer both online and offline classes. Our online classes are conducted via Zoom with interactive sessions, digital worksheets, and regular assessments to ensure effective learning from home."
+    },
+    {
+      "question": "What materials are provided with the course?",
+      "answer": "Each level includes a comprehensive workbook, practice sheets, flash cards (for Abacus), and access to our online practice portal. Abacus students also receive a physical abacus kit in the first level."
+    },
+    {
+      "question": "Can my child learn both Abacus and Vedic Math together?",
+      "answer": "Yes, many students learn both! However, we recommend starting with Abacus at a younger age (5-10) and introducing Vedic Math later (10+). For students above 10, they can pursue both simultaneously with proper time management."
+    }
+  ]
+}
+

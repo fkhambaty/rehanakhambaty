@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Students - Rehana Khambaty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><span class="logo-shine"></span></span>
+                <span class="logo-text"></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="abacus.html">Abacus</a></li>
+                <li><a href="vedic-math.html">Vedic Math</a></li>
+                <li><a href="students.html" class="active">For Students</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background: linear-gradient(135deg, #1a1a2e 0%, #0d4f4f 50%, #083838 100%);">
+        <div class="container">
+            <span class="section-tag" style="background: rgba(255,255,255,0.15); color: white;">Practice & Learn</span>
+            <h1>Student Quiz Portal</h1>
+            <p>Test your skills with our comprehensive quizzes for each level. Track your progress and improve!</p>
+        </div>
+    </section>
+
+    <!-- Quiz Selection -->
+    <section style="padding: 80px 24px; background: var(--bg-cream);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Choose Your Quiz</span>
+                <h2 class="section-title">Select a Level to Begin</h2>
+                <p class="section-subtitle">Each quiz contains 30 questions. Enter your details before starting.</p>
+            </div>
+
+            <!-- Abacus Quizzes -->
+            <div style="margin-bottom: 60px;">
+                <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 30px; color: var(--primary);">
+                    <i class="fas fa-calculator" style="font-size: 1.5rem;"></i>
+                    Abacus Quizzes
+                </h3>
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+                    <a href="quiz.html?course=abacus&level=1" class="quiz-card">
+                        <div class="quiz-level">Level 1</div>
+                        <div class="quiz-name">Foundation</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=abacus&level=2" class="quiz-card">
+                        <div class="quiz-level">Level 2</div>
+                        <div class="quiz-name">Elementary</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=abacus&level=3" class="quiz-card">
+                        <div class="quiz-level">Level 3</div>
+                        <div class="quiz-name">Intermediate</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=abacus&level=4" class="quiz-card">
+                        <div class="quiz-level">Level 4</div>
+                        <div class="quiz-name">Pre-Advanced</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=abacus&level=5" class="quiz-card">
+                        <div class="quiz-level">Level 5</div>
+                        <div class="quiz-name">Advanced</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=abacus&level=6" class="quiz-card">
+                        <div class="quiz-level">Level 6</div>
+                        <div class="quiz-name">Expert</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=abacus&level=7" class="quiz-card">
+                        <div class="quiz-level">Level 7</div>
+                        <div class="quiz-name">Master</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=abacus&level=8" class="quiz-card">
+                        <div class="quiz-level">Level 8</div>
+                        <div class="quiz-name">Grand Master</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Vedic Math Quizzes -->
+            <div>
+                <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 30px; color: var(--accent-dark);">
+                    <i class="fas fa-brain" style="font-size: 1.5rem;"></i>
+                    Vedic Math Quizzes
+                </h3>
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+                    <a href="quiz.html?course=vedic&level=1" class="quiz-card vedic">
+                        <div class="quiz-level">Level 1</div>
+                        <div class="quiz-name">Foundation</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=vedic&level=2" class="quiz-card vedic">
+                        <div class="quiz-level">Level 2</div>
+                        <div class="quiz-name">Intermediate</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=vedic&level=3" class="quiz-card vedic">
+                        <div class="quiz-level">Level 3</div>
+                        <div class="quiz-name">Advanced</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=vedic&level=4" class="quiz-card vedic">
+                        <div class="quiz-level">Level 4</div>
+                        <div class="quiz-name">Expert</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=vedic&level=5" class="quiz-card vedic">
+                        <div class="quiz-level">Level 5</div>
+                        <div class="quiz-name">Master</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                    <a href="quiz.html?course=vedic&level=6" class="quiz-card vedic">
+                        <div class="quiz-level">Level 6</div>
+                        <div class="quiz-name">Grand Master</div>
+                        <div class="quiz-info">30 Questions</div>
+                        <div class="quiz-btn">Start Quiz <i class="fas fa-arrow-right"></i></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructions -->
+    <section style="padding: 60px 24px; background: var(--bg-warm);">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h3 style="margin-bottom: 24px;"><i class="fas fa-info-circle" style="color: var(--primary); margin-right: 10px;"></i>Quiz Instructions</h3>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: left;">
+                    <div style="background: white; padding: 24px; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                        <div style="width: 40px; height: 40px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 12px;">1</div>
+                        <h4 style="margin-bottom: 8px; font-size: 1rem;">Enter Your Details</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-light);">Provide your name and age before starting the quiz.</p>
+                    </div>
+                    <div style="background: white; padding: 24px; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                        <div style="width: 40px; height: 40px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 12px;">2</div>
+                        <h4 style="margin-bottom: 8px; font-size: 1rem;">Answer All Questions</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-light);">Each quiz has 30 multiple-choice questions. Select the best answer.</p>
+                    </div>
+                    <div style="background: white; padding: 24px; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                        <div style="width: 40px; height: 40px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-bottom: 12px;">3</div>
+                        <h4 style="margin-bottom: 8px; font-size: 1rem;">Get Your Results</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-light);">Submit to see your score. Results will be sent to your teacher.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon"><span class="logo-shine"></span></span>
+                        <span class="logo-text"></span>
+                    </a>
+                    <p>Empowering young minds with ancient mathematical wisdom and modern teaching techniques for over 30 years.</p>
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@rehanakhambaty" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919004865889" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="abacus.html">Abacus Program</a></li>
+                        <li><a href="vedic-math.html">Vedic Math</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>For Students</h4>
+                    <ul>
+                        <li><a href="students.html">Quiz Portal</a></li>
+                        <li><a href="quiz.html?course=abacus&level=1">Abacus Quiz</a></li>
+                        <li><a href="quiz.html?course=vedic&level=1">Vedic Math Quiz</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-laptop-house"></i> Classes available Online & Offline</li>
+                        <li><i class="fas fa-phone"></i> +91 9004865889</li>
+                        <li><i class="fas fa-envelope"></i> rehankhambaty@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rehana Khambaty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+        .quiz-card {
+            display: block;
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            text-decoration: none;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .quiz-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(13, 79, 79, 0.15);
+            border-color: var(--primary);
+        }
+        .quiz-card.vedic:hover {
+            box-shadow: 0 10px 30px rgba(212, 168, 83, 0.2);
+            border-color: var(--accent);
+        }
+        .quiz-level {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .quiz-card.vedic .quiz-level {
+            background: var(--accent);
+            color: var(--text-dark);
+        }
+        .quiz-name {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+        .quiz-info {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-bottom: 16px;
+        }
+        .quiz-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .quiz-card.vedic .quiz-btn {
+            color: var(--accent-dark);
+        }
+        @media (max-width: 1024px) {
+            .quiz-card {
+                padding: 20px;
+            }
+        }
+        @media (max-width: 768px) {
+            [style*="grid-template-columns: repeat(4"] {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+            [style*="grid-template-columns: repeat(3"] {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</body>
+</html>
+

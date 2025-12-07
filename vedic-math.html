@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedic Mathematics - Rehana Khambaty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><span class="logo-shine"></span></span>
+                <span class="logo-text"></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="abacus.html">Abacus</a></li>
+                <li><a href="vedic-math.html" class="active">Vedic Math</a></li>
+                <li><a href="students.html">For Students</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background: linear-gradient(135deg, #8B4513 0%, #5D2E0C 40%, #1a1a2e 100%);">
+        <div class="container">
+            <span class="section-tag" style="background: rgba(255,255,255,0.15); color: white;">Ancient Wisdom, Modern Results</span>
+            <h1>Vedic Mathematics</h1>
+            <p>Unlock the secrets of ancient Indian mathematical techniques. Solve complex problems in seconds using 16 powerful Vedic Sutras!</p>
+        </div>
+    </section>
+
+    <!-- Program Overview -->
+    <section class="program-overview" style="padding: 60px 24px; background: var(--bg-cream);">
+        <div class="container">
+            <div class="overview-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;">
+                <div class="overview-item" style="text-align: center; padding: 30px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="width: 60px; height: 60px; margin: 0 auto 16px; background: linear-gradient(135deg, #d4a853, #b8923d); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #1a1a2e; font-size: 1.5rem;">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <h4 style="margin-bottom: 8px;">16 Sutras</h4>
+                    <p style="font-size: 0.9rem;">Master all 16 Vedic mathematical formulas</p>
+                </div>
+                <div class="overview-item" style="text-align: center; padding: 30px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="width: 60px; height: 60px; margin: 0 auto 16px; background: linear-gradient(135deg, #d4a853, #b8923d); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #1a1a2e; font-size: 1.5rem;">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h4 style="margin-bottom: 8px;">Ages 10+</h4>
+                    <p style="font-size: 0.9rem;">Ideal for students preparing for exams</p>
+                </div>
+                <div class="overview-item" style="text-align: center; padding: 30px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="width: 60px; height: 60px; margin: 0 auto 16px; background: linear-gradient(135deg, #d4a853, #b8923d); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #1a1a2e; font-size: 1.5rem;">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h4 style="margin-bottom: 8px;">6 Levels</h4>
+                    <p style="font-size: 0.9rem;">From basics to competition mastery</p>
+                </div>
+                <div class="overview-item" style="text-align: center; padding: 30px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="width: 60px; height: 60px; margin: 0 auto 16px; background: linear-gradient(135deg, #d4a853, #b8923d); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #1a1a2e; font-size: 1.5rem;">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h4 style="margin-bottom: 8px;">Exam Ready</h4>
+                    <p style="font-size: 0.9rem;">Perfect for competitive exam preparation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is Vedic Math -->
+    <section style="padding: 80px 24px; background: var(--bg-warm);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                <div>
+                    <span class="section-tag" style="background: rgba(212, 168, 83, 0.2); color: var(--accent-dark);">The Ancient Science</span>
+                    <h2 style="margin: 16px 0 24px;">What is Vedic Mathematics?</h2>
+                    <p style="margin-bottom: 16px; line-height: 1.8;">Vedic Mathematics is a collection of techniques, alternatively called sutras, derived from ancient Hindu scriptures called the Vedas. These 16 sutras (formulas) and 13 sub-sutras were rediscovered by Bharati Krishna Tirthaji in the early 20th century.</p>
+                    <p style="margin-bottom: 24px; line-height: 1.8;">These techniques allow you to solve complex mathematical calculations mentally within seconds - much faster than conventional methods taught in schools!</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div style="padding: 20px; background: white; border-radius: 12px; box-shadow: var(--shadow-sm);">
+                            <h4 style="color: var(--accent-dark); margin-bottom: 8px;">10x Faster</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-light);">Solve problems 10 times faster than traditional methods</p>
+                        </div>
+                        <div style="padding: 20px; background: white; border-radius: 12px; box-shadow: var(--shadow-sm);">
+                            <h4 style="color: var(--accent-dark); margin-bottom: 8px;">100% Mental</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-light);">All calculations done mentally, no pen & paper needed</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="background: linear-gradient(135deg, #d4a853 0%, #e8c584 100%); border-radius: 24px; padding: 40px; text-align: center;">
+                    <h3 style="color: #1a1a2e; margin-bottom: 30px; font-size: 1.5rem;">The 16 Vedic Sutras</h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; text-align: left;">
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">1. Ekadhikena Purvena</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">2. Nikhilam Sutra</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">3. Urdhva-Tiryak</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">4. Paravartya Yojayet</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">5. Shunyam Samya</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">6. Anurupye Shunyam</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">7. Sankalana Vyavakalanabhyam</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">8. Puranapuranabhyam</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">9. Chalana-Kalanabhyam</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">10. Yavadunam</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">11. Vyashtisamanstih</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">12. Shesanyankena</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">13. Sopantyadvayamantyam</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">14. Ekanyunena Purvena</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">15. Gunitasamuchyah</div>
+                        <div style="background: rgba(255,255,255,0.9); padding: 12px 16px; border-radius: 8px; font-size: 0.85rem;">16. Gunakasamuchyah</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Levels Section -->
+    <section class="levels-section" id="levels">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Course Packages</span>
+                <h2 class="section-title">Vedic Math Levels</h2>
+                <p class="section-subtitle">Master ancient mathematical techniques level by level</p>
+            </div>
+
+            <!-- Level 1: Foundation -->
+            <div class="level-card" id="beginner">
+                <div class="level-header vedic">
+                    <div class="level-info">
+                        <div class="level-number vedic">1</div>
+                        <div class="level-title">
+                            <h3>Foundation Level</h3>
+                            <span>Introduction to Vedic Sutras • 2 months</span>
+                        </div>
+                    </div>
+                    <div class="level-meta">
+                        <div class="level-price" data-course="vedic" data-level="1" style="color: var(--accent-dark);">₹3,999</div>
+                        <div class="level-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="content-grid">
+                        <div class="content-box">
+                            <h4><i class="fas fa-book"></i> What You'll Learn</h4>
+                            <ul>
+                                <li>Introduction to Vedic Mathematics history</li>
+                                <li>Nikhilam Sutra (all from 9, last from 10)</li>
+                                <li>Fast multiplication near base 10, 100</li>
+                                <li>Multiplication of numbers near each other</li>
+                                <li>Quick addition and subtraction tricks</li>
+                                <li>Number patterns and relationships</li>
+                                <li>Complement method for subtraction</li>
+                                <li>Mental math warm-up exercises</li>
+                            </ul>
+                        </div>
+                        <div class="content-box">
+                            <h4><i class="fas fa-star"></i> Skills Developed</h4>
+                            <ul>
+                                <li>Understanding of Vedic principles</li>
+                                <li>2-digit instant multiplication</li>
+                                <li>Mental calculation confidence</li>
+                                <li>Pattern recognition ability</li>
+                                <li>Quick thinking skills</li>
+                                <li>Math anxiety reduction</li>
+                            </ul>
+                            <h4 style="margin-top: 24px;"><i class="fas fa-gift"></i> Package Includes</h4>
+                            <ul>
+                                <li>Comprehensive course workbook</li>
+                                <li>Practice question bank (500+ problems)</li>
+                                <li>Video tutorials access</li>
+                                <li>Certificate upon completion</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="enroll-btn" style="background: linear-gradient(135deg, #d4a853, #e8c584);">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Level 2: Intermediate -->
+            <div class="level-card">
+                <div class="level-header vedic">
+                    <div class="level-info">
+                        <div class="level-number vedic">2</div>
+                        <div class="level-title">
+                            <h3>Intermediate Level</h3>
+                            <span>Advanced multiplication & division • 3 months</span>
+                        </div>
+                    </div>
+                    <div class="level-meta">
+                        <div class="level-price" data-course="vedic" data-level="2" style="color: var(--accent-dark);">₹4,999</div>
+                        <div class="level-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="content-grid">
+                        <div class="content-box">
+                            <h4><i class="fas fa-book"></i> What You'll Learn</h4>
+                            <ul>
+                                <li>Urdhva-Tiryak Sutra (vertically & crosswise)</li>
+                                <li>General multiplication of any numbers</li>
+                                <li>Squaring numbers ending in 5</li>
+                                <li>Squaring numbers near 50, 100, etc.</li>
+                                <li>Division by 9 and its multiples</li>
+                                <li>Division using Nikhilam method</li>
+                                <li>Cube calculations</li>
+                                <li>Finding cube roots mentally</li>
+                            </ul>
+                        </div>
+                        <div class="content-box">
+                            <h4><i class="fas fa-star"></i> Skills Developed</h4>
+                            <ul>
+                                <li>3-digit multiplication mastery</li>
+                                <li>Perfect square calculations</li>
+                                <li>Fast division ability</li>
+                                <li>Cube calculation skills</li>
+                                <li>Enhanced mental math speed</li>
+                                <li>Problem-solving confidence</li>
+                            </ul>
+                            <h4 style="margin-top: 24px;"><i class="fas fa-gift"></i> Package Includes</h4>
+                            <ul>
+                                <li>Advanced workbook with solutions</li>
+                                <li>1000+ practice problems</li>
+                                <li>Weekly online tests</li>
+                                <li>Doubt clearing sessions</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="enroll-btn" style="background: linear-gradient(135deg, #d4a853, #e8c584);">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Level 3: Advanced -->
+            <div class="level-card" id="advanced">
+                <div class="level-header vedic">
+                    <div class="level-info">
+                        <div class="level-number vedic">3</div>
+                        <div class="level-title">
+                            <h3>Advanced Level</h3>
+                            <span>Complete Sutra mastery • 3 months</span>
+                        </div>
+                    </div>
+                    <div class="level-meta">
+                        <div class="level-price" data-course="vedic" data-level="3" style="color: var(--accent-dark);">₹5,999</div>
+                        <div class="level-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="content-grid">
+                        <div class="content-box">
+                            <h4><i class="fas fa-book"></i> What You'll Learn</h4>
+                            <ul>
+                                <li>All 16 Vedic Sutras in depth</li>
+                                <li>All 13 Sub-Sutras application</li>
+                                <li>Fraction operations using Vedic methods</li>
+                                <li>Decimal calculations shortcuts</li>
+                                <li>Percentage calculation tricks</li>
+                                <li>Ratio and proportion shortcuts</li>
+                                <li>HCF and LCM Vedic methods</li>
+                                <li>Algebraic equation shortcuts</li>
+                            </ul>
+                        </div>
+                        <div class="content-box">
+                            <h4><i class="fas fa-star"></i> Skills Developed</h4>
+                            <ul>
+                                <li>Complete sutra mastery</li>
+                                <li>Fraction & decimal expertise</li>
+                                <li>Algebra shortcut knowledge</li>
+                                <li>School exam excellence</li>
+                                <li>Mental calculation speed</li>
+                                <li>Analytical thinking</li>
+                            </ul>
+                            <h4 style="margin-top: 24px;"><i class="fas fa-gift"></i> Package Includes</h4>
+                            <ul>
+                                <li>Complete sutra reference guide</li>
+                                <li>School exam question banks</li>
+                                <li>Video library access</li>
+                                <li>Monthly assessments</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="enroll-btn" style="background: linear-gradient(135deg, #d4a853, #e8c584);">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Level 4: Expert -->
+            <div class="level-card">
+                <div class="level-header vedic">
+                    <div class="level-info">
+                        <div class="level-number vedic">4</div>
+                        <div class="level-title">
+                            <h3>Expert Level</h3>
+                            <span>Higher mathematics applications • 4 months</span>
+                        </div>
+                    </div>
+                    <div class="level-meta">
+                        <div class="level-price" data-course="vedic" data-level="4" style="color: var(--accent-dark);">₹6,999</div>
+                        <div class="level-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="content-grid">
+                        <div class="content-box">
+                            <h4><i class="fas fa-book"></i> What You'll Learn</h4>
+                            <ul>
+                                <li>Quadratic equation instant solutions</li>
+                                <li>Simultaneous equations Vedic method</li>
+                                <li>Geometry measurement shortcuts</li>
+                                <li>Trigonometry value calculations</li>
+                                <li>Coordinate geometry tricks</li>
+                                <li>Polynomial factorization</li>
+                                <li>Series and sequences shortcuts</li>
+                                <li>Logarithm calculation methods</li>
+                            </ul>
+                        </div>
+                        <div class="content-box">
+                            <h4><i class="fas fa-star"></i> Skills Developed</h4>
+                            <ul>
+                                <li>Equation solving mastery</li>
+                                <li>Geometry shortcuts knowledge</li>
+                                <li>Trigonometry speed skills</li>
+                                <li>Board exam preparation</li>
+                                <li>Competitive exam readiness</li>
+                                <li>Advanced problem-solving</li>
+                            </ul>
+                            <h4 style="margin-top: 24px;"><i class="fas fa-gift"></i> Package Includes</h4>
+                            <ul>
+                                <li>Board exam preparation kit</li>
+                                <li>Previous year question analysis</li>
+                                <li>One-on-one mentorship</li>
+                                <li>Competitive exam samples</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="enroll-btn" style="background: linear-gradient(135deg, #d4a853, #e8c584);">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Level 5: Master -->
+            <div class="level-card">
+                <div class="level-header vedic">
+                    <div class="level-info">
+                        <div class="level-number vedic">5</div>
+                        <div class="level-title">
+                            <h3>Master Level</h3>
+                            <span>Competitive exam excellence • 4 months</span>
+                        </div>
+                    </div>
+                    <div class="level-meta">
+                        <div class="level-price" data-course="vedic" data-level="5" style="color: var(--accent-dark);">₹7,999</div>
+                        <div class="level-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="content-grid">
+                        <div class="content-box">
+                            <h4><i class="fas fa-book"></i> What You'll Learn</h4>
+                            <ul>
+                                <li>Calculus introduction using Vedic methods</li>
+                                <li>Differentiation shortcuts</li>
+                                <li>Integration Vedic techniques</li>
+                                <li>Complex number calculations</li>
+                                <li>Competition mathematics strategies</li>
+                                <li>IIT-JEE level problem solving</li>
+                                <li>Olympiad preparation techniques</li>
+                                <li>Speed problem solving under pressure</li>
+                            </ul>
+                        </div>
+                        <div class="content-box">
+                            <h4><i class="fas fa-star"></i> Skills Developed</h4>
+                            <ul>
+                                <li>Calculus fundamentals</li>
+                                <li>JEE/NEET math preparation</li>
+                                <li>Olympiad problem solving</li>
+                                <li>Time management in exams</li>
+                                <li>Accuracy under pressure</li>
+                                <li>Strategic approach to tests</li>
+                            </ul>
+                            <h4 style="margin-top: 24px;"><i class="fas fa-gift"></i> Package Includes</h4>
+                            <ul>
+                                <li>JEE/NEET math shortcuts guide</li>
+                                <li>Olympiad problem collections</li>
+                                <li>Mock test series</li>
+                                <li>Personal progress tracking</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="enroll-btn" style="background: linear-gradient(135deg, #d4a853, #e8c584);">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Level 6: Grand Master -->
+            <div class="level-card">
+                <div class="level-header vedic">
+                    <div class="level-info">
+                        <div class="level-number vedic">6</div>
+                        <div class="level-title">
+                            <h3>Grand Master Level</h3>
+                            <span>Complete mastery & teaching • 5 months</span>
+                        </div>
+                    </div>
+                    <div class="level-meta">
+                        <div class="level-price" data-course="vedic" data-level="6" style="color: var(--accent-dark);">₹8,999</div>
+                        <div class="level-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="level-content">
+                    <div class="content-grid">
+                        <div class="content-box">
+                            <h4><i class="fas fa-book"></i> What You'll Learn</h4>
+                            <ul>
+                                <li>Advanced calculus applications</li>
+                                <li>Integration mastery shortcuts</li>
+                                <li>Higher mathematics Vedic techniques</li>
+                                <li>Research-level problem solving</li>
+                                <li>Creating new shortcut methods</li>
+                                <li>Teaching methodology training</li>
+                                <li>Workshop and seminar conduct</li>
+                                <li>Demonstration and presentation skills</li>
+                            </ul>
+                        </div>
+                        <div class="content-box">
+                            <h4><i class="fas fa-star"></i> Skills Developed</h4>
+                            <ul>
+                                <li>Complete Vedic math mastery</li>
+                                <li>Teaching certification</li>
+                                <li>Research capability</li>
+                                <li>Public demonstration ability</li>
+                                <li>Workshop conducting skills</li>
+                                <li>Career opportunity access</li>
+                            </ul>
+                            <h4 style="margin-top: 24px;"><i class="fas fa-gift"></i> Package Includes</h4>
+                            <ul>
+                                <li>Vedic Math Teacher certification</li>
+                                <li>Teaching resource materials</li>
+                                <li>Career guidance support</li>
+                                <li>Alumni network access</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="enroll-btn" style="background: linear-gradient(135deg, #d4a853, #e8c584);">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Should Learn -->
+    <section style="padding: 80px 24px; background: var(--bg-warm);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Perfect For</span>
+                <h2 class="section-title">Who Should Learn Vedic Math?</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;">
+                <div style="text-align: center; padding: 30px 20px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="font-size: 3rem; margin-bottom: 16px;">📚</div>
+                    <h4 style="margin-bottom: 8px;">School Students</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Excel in mathematics exams and build a strong foundation</p>
+                </div>
+                <div style="text-align: center; padding: 30px 20px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="font-size: 3rem; margin-bottom: 16px;">🎯</div>
+                    <h4 style="margin-bottom: 8px;">Competitive Exam Aspirants</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Crack JEE, NEET, CAT, Bank exams with speed</p>
+                </div>
+                <div style="text-align: center; padding: 30px 20px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="font-size: 3rem; margin-bottom: 16px;">💼</div>
+                    <h4 style="margin-bottom: 8px;">Working Professionals</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Quick calculations for business and finance</p>
+                </div>
+                <div style="text-align: center; padding: 30px 20px; background: white; border-radius: 16px; box-shadow: var(--shadow-sm);">
+                    <div style="font-size: 3rem; margin-bottom: 16px;">👨‍🏫</div>
+                    <h4 style="margin-bottom: 8px;">Teachers</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Learn to teach math in an engaging way</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" style="background: linear-gradient(135deg, #8B4513 0%, #5D2E0C 40%, #1a1a2e 100%);">
+        <div class="cta-background"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Start Your Vedic Math Journey Today!</h2>
+                <p>Discover the ancient secrets of lightning-fast calculations. Book a free demo class and experience the magic of Vedic Mathematics!</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-light">Book Free Demo</a>
+                    <a href="tel:+919876543210" class="btn btn-outline-light"><i class="fas fa-phone"></i> Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon"><span class="logo-shine"></span></span>
+                        <span class="logo-text"></span>
+                    </a>
+                    <p>Empowering young minds with ancient mathematical wisdom and modern teaching techniques for over 30 years.</p>
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@rehanakhambaty" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919004865889" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="abacus.html">Abacus Program</a></li>
+                        <li><a href="vedic-math.html">Vedic Math</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Vedic Math Levels</h4>
+                    <ul>
+                        <li><a href="#beginner">Foundation (Level 1)</a></li>
+                        <li><a href="#advanced">Advanced (Level 3)</a></li>
+                        <li><a href="#levels">View All Levels</a></li>
+                        <li><a href="abacus.html">Abacus Courses</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-laptop-house"></i> Classes available Online & Offline</li>
+                        <li><i class="fas fa-phone"></i> +91 9004865889</li>
+                        <li><i class="fas fa-envelope"></i> rehankhambaty@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rehana Khambaty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

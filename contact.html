@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Rehana Khambaty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><span class="logo-shine"></span></span>
+                <span class="logo-text"></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="abacus.html">Abacus</a></li>
+                <li><a href="vedic-math.html">Vedic Math</a></li>
+                <li><a href="students.html">For Students</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-tag" style="background: rgba(255,255,255,0.15); color: white;">Get In Touch</span>
+            <h1>Contact Us</h1>
+            <p>Have questions? We'd love to hear from you. Book a free demo or reach out for any inquiries.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <h3>Let's Connect</h3>
+                    <p style="color: rgba(255,255,255,0.75); margin-bottom: 32px;">Ready to start your child's journey to mathematical excellence? Reach out to us through any of these channels.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fas fa-laptop-house"></i>
+                        </div>
+                        <div class="contact-item-text">
+                            <strong>Class Mode</strong>
+                            <span>Classes available Online & Offline<br>Learn from anywhere!</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-item-text">
+                            <strong>Call Us</strong>
+                            <span>+91 9004865889</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-item-text">
+                            <strong>Email Us</strong>
+                            <span>rehankhambaty@gmail.com</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-item-text">
+                            <strong>Working Hours</strong>
+                            <span>Monday - Saturday: 9AM - 7PM<br>Sunday: Closed</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 32px;">
+                        <h4 style="color: white; margin-bottom: 16px; font-family: var(--font-body); font-weight: 600;">Follow Us</h4>
+                        <div class="social-links">
+                            <a href="https://www.youtube.com/@rehanakhambaty" target="_blank"><i class="fab fa-youtube"></i></a>
+                            <a href="https://wa.me/919004865889" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 8px;">Book a Free Demo</h3>
+                    <p style="color: var(--text-light); margin-bottom: 32px;">Fill out the form below and we'll get back to you within 24 hours.</p>
+                    
+                    <!-- Form using FormSubmit service to send emails -->
+                    <form id="contactForm" action="https://formsubmit.co/rehankhambaty@gmail.com" method="POST">
+                        <!-- FormSubmit Configuration -->
+                        <input type="hidden" name="_subject" value="New Demo Class Request - Rehana Khambaty">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_next" value="thankyou.html">
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="parentName">Parent's Name *</label>
+                                <input type="text" id="parentName" name="Parent Name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentName">Student's Name *</label>
+                                <input type="text" id="studentName" name="Student Name" placeholder="Enter student's name" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="Email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="Phone" placeholder="Enter 10-digit mobile" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="studentAge">Student's Age *</label>
+                                <select id="studentAge" name="Student Age" required>
+                                    <option value="">Select age</option>
+                                    <option value="5-7 years">5-7 years</option>
+                                    <option value="8-10 years">8-10 years</option>
+                                    <option value="11-14 years">11-14 years</option>
+                                    <option value="15+ years">15+ years</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="course">Interested Course *</label>
+                                <select id="course" name="Interested Course" required>
+                                    <option value="">Select course</option>
+                                    <option value="Abacus Program">Abacus Program</option>
+                                    <option value="Vedic Mathematics">Vedic Mathematics</option>
+                                    <option value="Both Programs">Both Programs</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Message</label>
+                            <textarea id="message" name="Message" placeholder="Tell us about your child's current level, any specific requirements, or preferred timing for demo class..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane" style="margin-right: 8px;"></i> Book Free Demo
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="padding: 80px 24px; background: var(--bg-warm);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQs</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background: white; border-radius: 16px; margin-bottom: 16px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                    <div style="padding: 24px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="this.parentElement.classList.toggle('open')">
+                        <h4 style="font-size: 1.05rem; font-family: var(--font-body); font-weight: 600;">What is the ideal age to start Abacus?</h4>
+                        <i class="fas fa-chevron-down" style="color: var(--primary); transition: transform 0.3s;"></i>
+                    </div>
+                    <div style="padding: 0 24px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+                        <p style="padding-bottom: 24px; color: var(--text-medium);">The ideal age to start Abacus is between 5-7 years when children's brains are most receptive to visual learning. However, children up to 14 years can still benefit greatly from the program.</p>
+                    </div>
+                </div>
+                
+                <div style="background: white; border-radius: 16px; margin-bottom: 16px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                    <div style="padding: 24px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="this.parentElement.classList.toggle('open')">
+                        <h4 style="font-size: 1.05rem; font-family: var(--font-body); font-weight: 600;">How long does it take to complete the full program?</h4>
+                        <i class="fas fa-chevron-down" style="color: var(--primary); transition: transform 0.3s;"></i>
+                    </div>
+                    <div style="padding: 0 24px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+                        <p style="padding-bottom: 24px; color: var(--text-medium);">The complete Abacus program (8 levels) takes approximately 3-4 years with regular practice. Vedic Math (6 levels) can be completed in 2-2.5 years. The duration depends on the student's dedication and practice.</p>
+                    </div>
+                </div>
+                
+                <div style="background: white; border-radius: 16px; margin-bottom: 16px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                    <div style="padding: 24px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="this.parentElement.classList.toggle('open')">
+                        <h4 style="font-size: 1.05rem; font-family: var(--font-body); font-weight: 600;">Do you offer online classes?</h4>
+                        <i class="fas fa-chevron-down" style="color: var(--primary); transition: transform 0.3s;"></i>
+                    </div>
+                    <div style="padding: 0 24px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+                        <p style="padding-bottom: 24px; color: var(--text-medium);">Yes! We offer both online and offline classes. Our online classes are conducted via Zoom with interactive sessions, digital worksheets, and regular assessments to ensure effective learning from home.</p>
+                    </div>
+                </div>
+                
+                <div style="background: white; border-radius: 16px; margin-bottom: 16px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                    <div style="padding: 24px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="this.parentElement.classList.toggle('open')">
+                        <h4 style="font-size: 1.05rem; font-family: var(--font-body); font-weight: 600;">What materials are provided with the course?</h4>
+                        <i class="fas fa-chevron-down" style="color: var(--primary); transition: transform 0.3s;"></i>
+                    </div>
+                    <div style="padding: 0 24px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+                        <p style="padding-bottom: 24px; color: var(--text-medium);">Each level includes a comprehensive workbook, practice sheets, flash cards (for Abacus), and access to our online practice portal. Abacus students also receive a physical abacus kit in the first level.</p>
+                    </div>
+                </div>
+                
+                <div style="background: white; border-radius: 16px; margin-bottom: 16px; overflow: hidden; box-shadow: var(--shadow-sm);">
+                    <div style="padding: 24px; cursor: pointer; display: flex; justify-content: space-between; align-items: center;" onclick="this.parentElement.classList.toggle('open')">
+                        <h4 style="font-size: 1.05rem; font-family: var(--font-body); font-weight: 600;">Can my child learn both Abacus and Vedic Math together?</h4>
+                        <i class="fas fa-chevron-down" style="color: var(--primary); transition: transform 0.3s;"></i>
+                    </div>
+                    <div style="padding: 0 24px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+                        <p style="padding-bottom: 24px; color: var(--text-medium);">Yes, many students learn both! However, we recommend starting with Abacus at a younger age (5-10) and introducing Vedic Math later (10+). For students above 10, they can pursue both simultaneously with proper time management.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Mode Section (replaces Map) -->
+    <section style="padding: 0;">
+        <div style="background: var(--bg-cream); padding: 60px 24px;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Learn Your Way</h2>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; max-width: 800px; margin: 0 auto;">
+                    <div style="background: var(--gradient-hero); border-radius: 24px; padding: 40px; text-align: center; color: white;">
+                        <i class="fas fa-laptop" style="font-size: 3rem; margin-bottom: 20px; color: var(--accent);"></i>
+                        <h3 style="color: white; margin-bottom: 12px;">Online Classes</h3>
+                        <p style="color: rgba(255,255,255,0.75); font-size: 0.95rem;">Interactive Zoom sessions from the comfort of your home. Learn from anywhere in the world!</p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, #d4a853 0%, #b8923d 100%); border-radius: 24px; padding: 40px; text-align: center; color: #1a1a2e;">
+                        <i class="fas fa-chalkboard-teacher" style="font-size: 3rem; margin-bottom: 20px; color: #1a1a2e;"></i>
+                        <h3 style="margin-bottom: 12px;">Offline Classes</h3>
+                        <p style="font-size: 0.95rem; opacity: 0.85;">In-person coaching with hands-on practice and personal attention.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon"><span class="logo-shine"></span></span>
+                        <span class="logo-text"></span>
+                    </a>
+                    <p>Empowering young minds with ancient mathematical wisdom and modern teaching techniques for over 30 years.</p>
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@rehanakhambaty" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919004865889" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="abacus.html">Abacus Program</a></li>
+                        <li><a href="vedic-math.html">Vedic Math</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="abacus.html#foundation">Abacus Foundation</a></li>
+                        <li><a href="abacus.html#intermediate">Abacus Intermediate</a></li>
+                        <li><a href="abacus.html#advanced">Abacus Advanced</a></li>
+                        <li><a href="vedic-math.html#beginner">Vedic Math Basics</a></li>
+                        <li><a href="vedic-math.html#advanced">Advanced Vedic Math</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-laptop-house"></i> Classes available Online & Offline</li>
+                        <li><i class="fas fa-phone"></i> +91 9004865889</li>
+                        <li><i class="fas fa-envelope"></i> rehankhambaty@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM - 7PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rehana Khambaty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // FAQ Toggle Styles
+        document.querySelectorAll('[onclick]').forEach(el => {
+            el.addEventListener('click', function() {
+                const parent = this.parentElement;
+                const content = parent.querySelector('div:last-child');
+                const icon = this.querySelector('i');
+                
+                if (parent.classList.contains('open')) {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    content.style.paddingTop = '0';
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    content.style.maxHeight = '0';
+                    icon.style.transform = 'rotate(0)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

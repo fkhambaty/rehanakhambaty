@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Rehana Khambaty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .admin-wrap { min-height: 100vh; background: var(--bg-cream); padding: 120px 24px 60px; }
+        .admin-card { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); padding: 36px; }
+        .admin-header { display:flex; align-items:center; gap:12px; margin-bottom: 20px; }
+        .admin-header i { color: var(--primary); font-size:1.4rem; }
+        .pin-input { width: 260px; padding: 14px 16px; border:2px solid #eee; border-radius: 12px; font-size: 1rem; }
+        .pin-actions { display:flex; gap:12px; margin-top: 16px; }
+        .pin-btn { padding: 12px 18px; border-radius: 10px; border:none; cursor:pointer; font-weight:600; }
+        .pin-btn.primary { background: var(--gradient-primary); color:#fff; }
+        .pin-error { color:#e74c3c; font-size:0.95rem; margin-top: 10px; display:none; }
+        .rates-grid { display:grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+        .rates-block { border:1px solid #f0f0f0; border-radius: 16px; padding: 20px; }
+        .rates-block h3 { font-size:1.1rem; margin-bottom: 12px; }
+        .rate-row { display:grid; grid-template-columns: 1fr 140px; align-items:center; gap: 12px; padding: 8px 0; border-bottom:1px dashed #eee; }
+        .rate-row:last-child { border-bottom:none; }
+        .rate-row label { color: var(--text-medium); font-weight:600; }
+        .rate-input { width: 100%; padding: 10px 12px; border:2px solid #eee; border-radius: 10px; font-size:0.95rem; }
+        .admin-actions { display:flex; gap:12px; margin-top: 20px; }
+        .admin-note { margin-top: 10px; color: var(--text-light); font-size: 0.9rem; }
+        .success-banner { display:none; margin-top:16px; padding: 12px 14px; background:#e8f7ef; color:#1e7e34; border-radius:10px; font-weight:600; }
+        .danger { background:#fbeaea; color:#a33; }
+        @media (max-width: 768px) { .rates-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><span class="logo-shine"></span></span>
+                <span class="logo-text"></span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="abacus.html">Abacus</a></li>
+                <li><a href="vedic-math.html">Vedic Math</a></li>
+                <li><a href="students.html">For Students</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="admin-wrap">
+        <div class="admin-card" id="pinCard">
+            <div class="admin-header"><i class="fas fa-lock"></i><h2>Admin Access</h2></div>
+            <p>Enter your 6-digit PIN to continue.</p>
+            <input type="password" id="pinInput" class="pin-input" placeholder="Enter PIN" maxlength="6" inputmode="numeric" autocomplete="off">
+            <div class="pin-actions">
+                <button class="pin-btn primary" id="pinSubmit"><i class="fas fa-unlock"></i> Unlock</button>
+                <a href="index.html" class="pin-btn" style="background:#f0f0f0; color: var(--text-dark);"><i class="fas fa-home"></i> Cancel</a>
+            </div>
+            <div class="pin-error" id="pinError"><i class="fas fa-exclamation-circle"></i> Incorrect PIN</div>
+        </div>
+
+        <div class="admin-card" id="ratesCard" style="display:none;">
+            <div class="admin-header"><i class="fas fa-sliders-h"></i><h2>Course Rates</h2></div>
+            <p style="color: var(--text-light); margin-bottom: 16px;">Update course fees. Changes are saved locally and applied across the site in this browser.</p>
+            <div class="rates-grid">
+                <div class="rates-block">
+                    <h3>Abacus (Levels 1-8)</h3>
+                    <div id="abacusRates"></div>
+                </div>
+                <div class="rates-block">
+                    <h3>Vedic Math (Levels 1-6)</h3>
+                    <div id="vedicRates"></div>
+                </div>
+            </div>
+            <div class="admin-actions">
+                <button class="pin-btn primary" id="saveRates"><i class="fas fa-save"></i> Save Rates</button>
+                <button class="pin-btn danger" id="clearRates"><i class="fas fa-trash"></i> Clear Overrides</button>
+            </div>
+            <div class="success-banner" id="saveBanner"><i class="fas fa-check-circle"></i> Rates saved. Refresh any open course pages to see updates.</div>
+            <div class="admin-note"><i class="fas fa-info-circle"></i> Tip: After saving, go to Abacus/Vedic pages to confirm prices.</div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Obfuscated PIN: digits are stored as charCodes offset by 57
+        function getExpectedPin() {
+            const enc = [112,113,111,106,106,105];
+            return enc.map(v => String.fromCharCode(v - 57)).join('');
+        }
+
+        function maskInputToDigits(el) {
+            el.addEventListener('input', () => {
+                el.value = el.value.replace(/\D/g, '').slice(0, 6);
+            });
+        }
+
+        async function loadBaseData() {
+            try {
+                const res = await fetch('api/courses.json', { cache: 'no-store' });
+                if (res.ok) return await res.json();
+            } catch (e) {}
+            return window.getInstituteCourseData ? window.getInstituteCourseData() : null;
+        }
+
+        function buildRatesUI(data) {
+            const overrides = JSON.parse(localStorage.getItem('rk_rates') || '{}');
+            const abEl = document.getElementById('abacusRates');
+            const vdEl = document.getElementById('vedicRates');
+            abEl.innerHTML = '';
+            vdEl.innerHTML = '';
+
+            data.courses.abacus.levels.forEach((lvl, idx) => {
+                const i = idx + 1;
+                const val = overrides.abacus && overrides.abacus[i] != null ? overrides.abacus[i] : lvl.price;
+                const row = document.createElement('div');
+                row.className = 'rate-row';
+                row.innerHTML = `<label>Level ${i} — ${lvl.name}</label><input class="rate-input" type="number" min="0" step="1" id="abacus_${i}" value="${val}">`;
+                abEl.appendChild(row);
+            });
+            data.courses.vedicMath.levels.forEach((lvl, idx) => {
+                const i = idx + 1;
+                const val = overrides.vedic && overrides.vedic[i] != null ? overrides.vedic[i] : lvl.price;
+                const row = document.createElement('div');
+                row.className = 'rate-row';
+                row.innerHTML = `<label>Level ${i} — ${lvl.name}</label><input class="rate-input" type="number" min="0" step="1" id="vedic_${i}" value="${val}">`;
+                vdEl.appendChild(row);
+            });
+        }
+
+        function saveRatesFromUI(data) {
+            const out = { abacus: {}, vedic: {} };
+            data.courses.abacus.levels.forEach((lvl, idx) => {
+                const i = idx + 1;
+                const v = parseInt(document.getElementById(`abacus_${i}`).value, 10);
+                if (!isNaN(v)) out.abacus[i] = v;
+            });
+            data.courses.vedicMath.levels.forEach((lvl, idx) => {
+                const i = idx + 1;
+                const v = parseInt(document.getElementById(`vedic_${i}`).value, 10);
+                if (!isNaN(v)) out.vedic[i] = v;
+            });
+            localStorage.setItem('rk_rates', JSON.stringify(out));
+        }
+
+        (async function initAdmin(){
+            const pinInput = document.getElementById('pinInput');
+            const pinSubmit = document.getElementById('pinSubmit');
+            const pinError = document.getElementById('pinError');
+            const pinCard = document.getElementById('pinCard');
+            const ratesCard = document.getElementById('ratesCard');
+
+            maskInputToDigits(pinInput);
+
+            const authed = sessionStorage.getItem('rk_admin') === '1';
+            let data = await loadBaseData();
+            if (!data) return;
+
+            function unlock() {
+                pinCard.style.display = 'none';
+                ratesCard.style.display = '';
+                sessionStorage.setItem('rk_admin', '1');
+                buildRatesUI(data);
+            }
+
+            if (authed) unlock();
+
+            pinSubmit.addEventListener('click', () => {
+                const expected = getExpectedPin();
+                if (pinInput.value === expected) {
+                    unlock();
+                } else {
+                    pinError.style.display = 'block';
+                    setTimeout(()=> pinError.style.display = 'none', 2000);
+                }
+            });
+
+            document.getElementById('saveRates').addEventListener('click', () => {
+                saveRatesFromUI(data);
+                document.getElementById('saveBanner').style.display = 'block';
+                setTimeout(()=>{ document.getElementById('saveBanner').style.display = 'none'; }, 2500);
+            });
+
+            document.getElementById('clearRates').addEventListener('click', () => {
+                localStorage.removeItem('rk_rates');
+                buildRatesUI(data);
+                document.getElementById('saveBanner').textContent = 'Overrides cleared. Defaults restored.';
+                document.getElementById('saveBanner').style.display = 'block';
+                setTimeout(()=>{ document.getElementById('saveBanner').style.display = 'none'; document.getElementById('saveBanner').textContent = 'Rates saved. Refresh any open course pages to see updates.'; }, 2500);
+            });
+        })();
+    </script>
+</body>
+</html>
