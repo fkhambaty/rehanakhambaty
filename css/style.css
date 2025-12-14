@@ -738,6 +738,169 @@ p {
     gap: 12px;
 }
 
+/* 3-Column Course Grid */
+.courses-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 1024px) {
+    .courses-grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===================================
+   Fee Overview Section
+   =================================== */
+.fee-overview-section {
+    padding: 80px 24px;
+    background: var(--bg-warm);
+}
+
+.fee-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+.fee-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fee-card h3 {
+    margin-bottom: 16px;
+    font-size: 1.3rem;
+}
+
+.fee-card-basic {
+    border-top: 4px solid #4CAF50;
+}
+
+.fee-card-basic h3 {
+    color: #2E7D32;
+}
+
+.fee-card-advance {
+    background: linear-gradient(135deg, #1a1a2e, #0d4f4f);
+    box-shadow: var(--shadow-lg);
+}
+
+.fee-card-advance h3 {
+    color: var(--accent);
+    margin: 16px 0;
+}
+
+.fee-card-advance .fee-price {
+    color: white;
+}
+
+.fee-card-advance .fee-label {
+    color: rgba(255,255,255,0.7);
+}
+
+.fee-card-advance .fee-details {
+    border-top-color: rgba(255,255,255,0.1);
+}
+
+.fee-card-advance .fee-details p {
+    color: rgba(255,255,255,0.6);
+}
+
+.fee-card-abacus {
+    border-top: 4px solid var(--primary);
+}
+
+.fee-card-abacus h3 {
+    color: var(--primary);
+}
+
+.fee-badge {
+    background: var(--accent);
+    color: var(--text-dark);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.fee-price {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.fee-label {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.fee-details {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+    width: 100%;
+}
+
+.fee-details p {
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.fee-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+}
+
+.fee-btn-basic {
+    background: #4CAF50;
+    color: white;
+}
+
+.fee-btn-abacus {
+    background: var(--primary);
+    color: white;
+}
+
+@media (max-width: 1024px) {
+    .fee-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    .fee-card-advance {
+        order: -1; /* Put featured card first on mobile */
+    }
+}
+
+@media (max-width: 768px) {
+    .fee-overview-section {
+        padding: 60px 16px;
+    }
+    
+    .fee-card {
+        padding: 30px 24px;
+        border-radius: 16px;
+    }
+    
+    .fee-price {
+        font-size: 2rem;
+    }
+    
+    .fee-btn {
+        width: 100%;
+        max-width: 200px;
+    }
+}
+
 /* ===================================
    Benefits Section
    =================================== */
@@ -1030,6 +1193,544 @@ p {
 .footer-bottom p {
     color: rgba(255, 255, 255, 0.4);
     font-size: 0.9rem;
+}
+
+/* ===================================
+   Program Overview Section
+   =================================== */
+.program-overview {
+    padding: 60px 24px;
+    background: var(--bg-cream);
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.overview-item {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+}
+
+.overview-item h4 {
+    margin-bottom: 8px;
+}
+
+.overview-item p {
+    font-size: 0.9rem;
+}
+
+.overview-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.overview-icon-green {
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+}
+
+.overview-icon-gold {
+    background: linear-gradient(135deg, #d4a853, #b8923d);
+    color: #1a1a2e;
+}
+
+.overview-icon-primary {
+    background: var(--gradient-primary);
+}
+
+@media (max-width: 1024px) {
+    .overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .program-overview {
+        padding: 40px 16px;
+    }
+    
+    .overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .overview-item {
+        padding: 20px 16px;
+    }
+    
+    .overview-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+    }
+    
+    .overview-item h4 {
+        font-size: 0.95rem;
+    }
+    
+    .overview-item p {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .overview-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    
+    .overview-item {
+        padding: 16px 12px;
+    }
+    
+    .overview-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ===================================
+   Skills Section
+   =================================== */
+.skills-section {
+    padding: 80px 24px;
+    background: var(--bg-warm);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.skill-card {
+    text-align: center;
+    padding: 30px 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+}
+
+.skill-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.skill-card h4 {
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+@media (max-width: 1024px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .skills-section {
+        padding: 60px 16px;
+    }
+    
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .skill-card {
+        padding: 24px 16px;
+    }
+    
+    .skill-emoji {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .skill-card {
+        padding: 20px 16px;
+    }
+}
+
+/* ===================================
+   Teaching Methods Section
+   =================================== */
+.teaching-methods-section {
+    padding: 60px 24px;
+    background: var(--bg-warm);
+}
+
+.methods-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.method-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.method-card h3 {
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+.method-card p {
+    color: var(--text-light);
+}
+
+.method-card-accent h3 {
+    color: var(--accent-dark);
+}
+
+.method-card-red h3 {
+    color: #c0392b;
+}
+
+.method-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.method-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
+.method-icon-accent {
+    background: var(--gradient-accent);
+}
+
+.method-icon-accent i {
+    color: var(--text-dark);
+}
+
+.method-icon-red {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+@media (max-width: 1024px) {
+    .methods-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .teaching-methods-section {
+        padding: 40px 16px;
+    }
+    
+    .method-card {
+        padding: 28px 20px;
+    }
+    
+    .method-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .method-icon i {
+        font-size: 1.5rem;
+    }
+}
+
+/* ===================================
+   Abacus Fee Grid
+   =================================== */
+.abacus-fee-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.abacus-fee-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.abacus-fee-card h4 {
+    margin-bottom: 8px;
+}
+
+.abacus-fee-card span {
+    color: var(--text-light);
+    font-size: 0.85rem;
+}
+
+.abacus-fee-price {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.abacus-fee-card-1 {
+    border-top: 4px solid var(--primary);
+}
+
+.abacus-fee-card-1 h4 {
+    color: var(--primary);
+}
+
+.abacus-fee-card-2 {
+    border-top: 4px solid var(--primary-light);
+}
+
+.abacus-fee-card-2 h4 {
+    color: var(--primary);
+}
+
+.abacus-fee-card-3 {
+    border-top: 4px solid var(--accent);
+}
+
+.abacus-fee-card-3 h4 {
+    color: var(--accent-dark);
+}
+
+.abacus-fee-card-4 {
+    border-top: 4px solid #e74c3c;
+}
+
+.abacus-fee-card-4 h4 {
+    color: #c0392b;
+}
+
+@media (max-width: 1024px) {
+    .abacus-fee-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .abacus-fee-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .abacus-fee-card {
+        padding: 24px 16px;
+    }
+    
+    .abacus-fee-price {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .abacus-fee-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    
+    .abacus-fee-card {
+        padding: 20px 12px;
+    }
+    
+    .abacus-fee-price {
+        font-size: 1.4rem;
+    }
+    
+    .abacus-fee-card h4 {
+        font-size: 0.9rem;
+    }
+}
+
+/* ===================================
+   Why Choose Us Grid
+   =================================== */
+.why-choose-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.why-card {
+    padding: 40px 30px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-medium);
+}
+
+.why-card h4 {
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    font-size: 0.95rem;
+    color: var(--text-light);
+}
+
+.why-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.why-icon i {
+    font-size: 2rem;
+}
+
+.why-icon-primary {
+    background: linear-gradient(135deg, rgba(13, 79, 79, 0.1), rgba(26, 122, 122, 0.2));
+}
+
+.why-icon-primary i {
+    color: var(--primary);
+}
+
+.why-icon-accent {
+    background: linear-gradient(135deg, rgba(212, 168, 83, 0.2), rgba(232, 197, 132, 0.3));
+}
+
+.why-icon-accent i {
+    color: var(--accent-dark);
+}
+
+@media (max-width: 1024px) {
+    .why-choose-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .why-choose-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .why-card {
+        padding: 28px 24px;
+    }
+    
+    .why-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .why-icon i {
+        font-size: 1.5rem;
+    }
+}
+
+/* ===================================
+   Achievements Section
+   =================================== */
+.achievements-section {
+    padding: 80px 24px;
+    background: var(--gradient-hero);
+}
+
+.section-tag-light {
+    background: rgba(255,255,255,0.15);
+    color: white;
+}
+
+.section-title-light {
+    color: white;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+.achievement-item {
+    padding: 40px 20px;
+}
+
+.achievement-number {
+    font-family: var(--font-display);
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 8px;
+}
+
+.achievement-item p {
+    color: rgba(255,255,255,0.8);
+    font-size: 1rem;
+}
+
+@media (max-width: 1024px) {
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .achievements-section {
+        padding: 60px 16px;
+    }
+    
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .achievement-item {
+        padding: 24px 16px;
+    }
+    
+    .achievement-number {
+        font-size: 2.5rem;
+    }
+    
+    .achievement-item p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .achievement-number {
+        font-size: 2rem;
+    }
 }
 
 /* ===================================
@@ -1402,8 +2103,10 @@ p {
 }
 
 /* ===================================
-   Responsive Design
+   Responsive Design - Mobile First
    =================================== */
+
+/* Tablet: 1024px and below */
 @media (max-width: 1024px) {
     .hero-content {
         grid-template-columns: 1fr;
@@ -1426,8 +2129,9 @@ p {
         display: none;
     }
     
-    .courses-grid {
-        grid-template-columns: 1fr;
+    .courses-grid,
+    .courses-grid[style*="grid-template-columns: repeat(3"] {
+        grid-template-columns: 1fr !important;
     }
     
     .benefits-grid {
@@ -1450,26 +2154,52 @@ p {
     .content-grid {
         grid-template-columns: 1fr;
     }
-}
-
-@media (max-width: 768px) {
-    :root {
-        --section-padding: 70px 0;
+    
+    /* Override inline grid styles */
+    [style*="grid-template-columns: repeat(4"] {
+        grid-template-columns: repeat(2, 1fr) !important;
     }
     
+    [style*="grid-template-columns: repeat(3"] {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Mobile: 768px and below */
+@media (max-width: 768px) {
+    :root {
+        --section-padding: 60px 0;
+    }
+    
+    html {
+        font-size: 15px;
+    }
+    
+    h1 { font-size: clamp(1.8rem, 6vw, 2.5rem); }
+    h2 { font-size: clamp(1.5rem, 5vw, 2rem); }
+    h3 { font-size: clamp(1.2rem, 4vw, 1.5rem); }
+    h4 { font-size: clamp(1rem, 3vw, 1.25rem); }
+    
+    .container {
+        padding: 0 16px;
+    }
+    
+    /* Navigation */
     .nav-menu {
         position: fixed;
         top: 0;
         right: -100%;
-        width: 80%;
-        max-width: 300px;
+        width: 85%;
+        max-width: 320px;
         height: 100vh;
         background: var(--primary-dark);
         flex-direction: column;
         align-items: flex-start;
-        padding: 100px 30px 30px;
+        padding: 80px 24px 30px;
         gap: 0;
         transition: var(--transition-medium);
+        box-shadow: -5px 0 30px rgba(0,0,0,0.3);
+        z-index: 1000;
     }
     
     .nav-menu.active {
@@ -1482,7 +2212,8 @@ p {
     
     .nav-menu a {
         display: block;
-        padding: 15px 0;
+        padding: 16px 0;
+        font-size: 1.1rem;
         border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
     
@@ -1491,40 +2222,272 @@ p {
         z-index: 1001;
     }
     
-    .benefits-grid {
-        grid-template-columns: 1fr;
+    .navbar {
+        padding: 12px 0;
     }
     
-    .hero-stats {
-        flex-direction: column;
-        gap: 20px;
+    .logo-icon {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .logo-icon::before,
+    .logo-icon::after {
+        font-size: 1.5rem !important;
+    }
+    
+    .logo-text::before {
+        font-size: 1rem !important;
+    }
+    
+    .logo-text::after {
+        font-size: 0.6rem !important;
+        letter-spacing: 2px !important;
+    }
+    
+    /* Hero Section */
+    .hero {
+        padding: 100px 16px 60px;
+        min-height: auto;
+    }
+    
+    .hero-logo-container {
+        margin-bottom: 24px;
+    }
+    
+    .hero-logo-icon {
+        width: 90px;
+        height: 90px;
+        border-radius: 24px;
+    }
+    
+    .hero-logo-icon::before,
+    .hero-logo-icon::after {
+        font-size: 2.8rem !important;
+    }
+    
+    .hero-title {
+        margin-bottom: 16px;
+    }
+    
+    .title-line {
+        font-size: clamp(1rem, 4vw, 1.5rem) !important;
+    }
+    
+    .title-highlight {
+        font-size: clamp(1.8rem, 7vw, 2.5rem) !important;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 24px;
+        padding: 0 8px;
     }
     
     .hero-buttons {
         flex-direction: column;
         align-items: center;
+        gap: 12px;
+        width: 100%;
     }
     
+    .hero-stats {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 32px;
+    }
+    
+    .stat {
+        flex: 1;
+        min-width: 90px;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .stat-label {
+        font-size: 0.75rem;
+    }
+    
+    /* Buttons */
     .btn {
         width: 100%;
-        max-width: 280px;
+        max-width: 300px;
         justify-content: center;
+        padding: 14px 24px;
+        font-size: 0.95rem;
     }
     
     .cta-buttons {
         flex-direction: column;
         align-items: center;
+        gap: 12px;
+        width: 100%;
+    }
+    
+    /* Sections */
+    .section-header {
+        margin-bottom: 40px;
+        padding: 0 8px;
+    }
+    
+    .section-tag {
+        font-size: 0.75rem;
+        padding: 6px 16px;
+    }
+    
+    .section-title {
+        font-size: 1.6rem !important;
+    }
+    
+    .section-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    /* Course Cards */
+    .courses-section {
+        padding: 60px 16px;
+    }
+    
+    .course-card {
+        padding: 28px 20px;
+    }
+    
+    .card-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 1.4rem;
+        margin-bottom: 16px;
+    }
+    
+    .course-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .course-features li {
+        font-size: 0.9rem;
+        padding: 8px 0;
+    }
+    
+    /* Benefits Grid */
+    .benefits-section {
+        padding: 60px 16px;
+    }
+    
+    .benefits-grid {
+        grid-template-columns: 1fr !important;
+        gap: 16px;
+    }
+    
+    .benefit-item {
+        padding: 28px 20px;
+    }
+    
+    .benefit-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 1.3rem;
+    }
+    
+    /* Testimonials */
+    .testimonials-section {
+        padding: 60px 16px;
+    }
+    
+    .testimonial-card {
+        padding: 24px;
+    }
+    
+    .testimonial-content p {
+        font-size: 0.95rem;
+    }
+    
+    /* CTA Section */
+    .cta-section {
+        padding: 60px 16px;
+    }
+    
+    .cta-content h2 {
+        font-size: 1.5rem !important;
+    }
+    
+    .cta-content p {
+        font-size: 0.95rem;
+        margin-bottom: 24px;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: 50px 16px 24px;
     }
     
     .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
+        grid-template-columns: 1fr !important;
+        gap: 32px;
+    }
+    
+    .footer-logo .logo-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .footer-links h4,
+    .footer-contact h4 {
+        font-size: 1rem;
+        margin-bottom: 16px;
+    }
+    
+    .footer-links ul a,
+    .footer-contact ul li {
+        font-size: 0.9rem;
+    }
+    
+    /* Page Hero */
+    .page-hero {
+        padding: 120px 16px 60px;
+    }
+    
+    .page-hero h1 {
+        font-size: 1.8rem !important;
+    }
+    
+    .page-hero p {
+        font-size: 1rem;
+    }
+    
+    /* Level Cards */
+    .levels-section {
+        padding: 60px 16px;
+    }
+    
+    .level-card {
+        border-radius: 16px;
+        margin-bottom: 24px;
     }
     
     .level-header {
         flex-direction: column;
         align-items: flex-start;
-        gap: 20px;
+        gap: 16px;
+        padding: 20px;
+    }
+    
+    .level-number {
+        width: 44px;
+        height: 44px;
+        font-size: 1.1rem;
+    }
+    
+    .level-title h3 {
+        font-size: 1.15rem;
+    }
+    
+    .level-title span {
+        font-size: 0.8rem;
     }
     
     .level-meta {
@@ -1532,26 +2495,228 @@ p {
         justify-content: space-between;
     }
     
-    .form-row {
-        grid-template-columns: 1fr;
-    }
-    
-    .contact-form {
-        padding: 30px;
-    }
-}
-
-@media (max-width: 480px) {
-    .logo-text {
-        font-size: 1rem;
-    }
-    
-    .course-card {
-        padding: 30px 24px;
+    .level-price {
+        font-size: 1.3rem;
     }
     
     .level-content.active {
-        padding: 24px;
+        padding: 20px;
+    }
+    
+    .content-box {
+        margin-bottom: 24px;
+    }
+    
+    .content-box h4 {
+        font-size: 1rem;
+    }
+    
+    .content-box ul li {
+        font-size: 0.9rem;
+        padding: 6px 0;
+    }
+    
+    .enroll-btn {
+        padding: 14px 28px;
+        font-size: 0.95rem;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    /* Contact Page */
+    .contact-section {
+        padding: 60px 16px;
+    }
+    
+    .contact-info-card {
+        padding: 28px 20px;
+        border-radius: 16px;
+    }
+    
+    .contact-info-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .contact-item {
+        margin-bottom: 20px;
+    }
+    
+    .contact-item-icon {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .contact-form {
+        padding: 24px 20px;
+        border-radius: 16px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    
+    .form-group {
+        margin-bottom: 16px;
+    }
+    
+    .form-group label {
+        font-size: 0.9rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 12px 14px;
+        font-size: 16px; /* Prevents iOS zoom */
+    }
+    
+    .submit-btn {
+        padding: 14px;
+        font-size: 1rem;
+    }
+    
+    /* About Page */
+    .about-section {
+        padding: 60px 16px;
+    }
+    
+    .about-grid {
+        gap: 40px;
+    }
+    
+    .about-badge {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        margin-top: 16px;
+        display: inline-block;
+    }
+    
+    .about-logo-3d {
+        width: 100px;
+        height: 100px;
+        font-size: 3rem;
+        border-radius: 28px;
+    }
+    
+    /* Override ALL inline grid styles for mobile */
+    [style*="display: grid"][style*="grid-template-columns: repeat(4"] {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 16px !important;
+    }
+    
+    [style*="display: grid"][style*="grid-template-columns: repeat(3"] {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    [style*="display: grid"][style*="grid-template-columns: 1fr 1fr"] {
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+    
+    /* Fee Overview Section */
+    [style*="transform: scale(1.05)"] {
+        transform: scale(1) !important;
+    }
+    
+    /* Program Overview Cards */
+    .program-overview,
+    [class*="overview"] {
+        padding: 40px 16px !important;
+    }
+    
+    .overview-item,
+    [class*="overview-item"] {
+        padding: 20px !important;
+    }
+}
+
+/* Small Mobile: 480px and below */
+@media (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+    
+    .hero {
+        padding: 90px 12px 50px;
+    }
+    
+    .hero-logo-icon {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .hero-logo-icon::before,
+    .hero-logo-icon::after {
+        font-size: 2.4rem !important;
+    }
+    
+    .title-highlight {
+        font-size: clamp(1.6rem, 8vw, 2rem) !important;
+    }
+    
+    .hero-stats {
+        gap: 12px;
+    }
+    
+    .stat {
+        min-width: 80px;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .course-card {
+        padding: 24px 16px;
+    }
+    
+    .card-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+    
+    .level-content.active {
+        padding: 16px;
+    }
+    
+    .section-title {
+        font-size: 1.4rem !important;
+    }
+    
+    .page-hero {
+        padding: 100px 12px 50px;
+    }
+    
+    .page-hero h1 {
+        font-size: 1.5rem !important;
+    }
+    
+    .contact-form {
+        padding: 20px 16px;
+    }
+    
+    /* Force single column for 4-column grids */
+    [style*="grid-template-columns: repeat(4"] {
+        grid-template-columns: 1fr !important;
+    }
+    
+    /* Fix inline styled boxes */
+    [style*="padding: 30px 20px"],
+    [style*="padding: 30px; background: white"],
+    [style*="padding: 40px 30px"] {
+        padding: 20px 16px !important;
+    }
+    
+    [style*="font-size: 3rem"] {
+        font-size: 2rem !important;
+    }
+    
+    [style*="font-size: 2.5rem"] {
+        font-size: 1.8rem !important;
     }
 }
 
