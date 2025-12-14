@@ -22,12 +22,220 @@
     }
   },
   "courses": {
+    "vedicMathBasic": {
+      "name": "Vedic Math Basic",
+      "shortName": "Vedic Basic",
+      "description": "Build a strong mathematical foundation with ancient Vedic techniques. Perfect for students in Grades 4 and above with fun magic tricks and puzzles.",
+      "ageGroup": "Grade 4+",
+      "totalLevels": 3,
+      "sessionsPerLevel": 12,
+      "benefits": [
+        "Mental Math Skills",
+        "Magic Tricks & Puzzles",
+        "Tables & Calendar Tricks",
+        "Division Shortcuts",
+        "Confidence Building",
+        "Fun Learning"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "name": "Grade 4 & 5",
+          "subtitle": "Foundation Building",
+          "sessions": 12,
+          "price": 5000,
+          "currency": "INR",
+          "topics": [
+            "1×1 Multiplication (2 & 3 Digit)",
+            "Base Method of Squaring (Part A, B, C)",
+            "Squaring Numbers ending with 5",
+            "Base Method Multiplication",
+            "Magic Addition (Friends of 10 Method)",
+            "1089 Magic",
+            "Magic Subtraction (-1 from each number)",
+            "Magic Totals",
+            "Birthday Magic",
+            "Magic Squares (3×3, 5×5, 7×7)",
+            "Multiplication Tables from 1 to 99",
+            "Table of 9 on Finger Tips",
+            "Fractions Butterfly Method",
+            "Japanese Multiplication",
+            "Brother Sister Magic",
+            "100 Years Calendar",
+            "Magic Division",
+            "Money Magic",
+            "Digit Sum Method"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Grade 6 & 7",
+          "subtitle": "Intermediate Level",
+          "sessions": 12,
+          "price": 5000,
+          "currency": "INR",
+          "topics": [
+            "1×1 Multiplication (2, 3, and 4 digits)",
+            "Base Method of Squaring (Part A, B, C)",
+            "Squaring Numbers ending with 5",
+            "Base Method Multiplication",
+            "Magic Addition (Friend of 10 Method)",
+            "Magic Subtraction (-1 from each numbers)",
+            "Basic Algebra Equations (Type A) (5x+6=30 types)",
+            "HCF & LCM",
+            "Birthday Magic",
+            "Magic Squares (3×3, 4×4, 5×5, 7×7)",
+            "Multiplication Table from 1 to 99",
+            "Tables of 6, 7, 8, 9, 10 on Finger Tips",
+            "Butterfly Fractions Method",
+            "Digit Sum Method",
+            "10 Years Calendar",
+            "Money Magic",
+            "Dhwajanka Division",
+            "Brother Sister Magic",
+            "Division Part 2",
+            "Square Roots"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Grade 8 & Above",
+          "subtitle": "Advanced Foundation",
+          "sessions": 12,
+          "price": 5000,
+          "currency": "INR",
+          "topics": [
+            "1×1 Multiplication (2, 3, 4 Digits)",
+            "Base Method of Squaring (Part A, B, C)",
+            "Squaring Numbers Ending with 5",
+            "Base Method of Multiplication",
+            "Magic Addition (Friends of 10 Method)",
+            "Magic Subtraction (-1 from each number)",
+            "Basic Algebra Equations (Type A)(5x+6=30 types)",
+            "HCF & LCM",
+            "Algebra Equation (Type B) (x+a)(x+b)=(x+c)(x+d)",
+            "Magic Squares (3×3, 5×5, 7×7)",
+            "Multiplication Tables from 1 to 99",
+            "Algebra Equations Type C (x & y variables)",
+            "Fractions Butterfly Method",
+            "Digit Sum Method",
+            "100 Year Calendar",
+            "Pythagoras Theorem",
+            "Dhwajanka Division Part 1",
+            "Division Part 2",
+            "Any Magic",
+            "Square Root"
+          ]
+        }
+      ]
+    },
+    "vedicMathAdvance": {
+      "name": "Vedic Math Advance",
+      "shortName": "Vedic Advance",
+      "description": "Complete mastery of Vedic Mathematics. From addition to algebra, squaring to cube roots - become a math wizard with 6 comprehensive levels!",
+      "ageGroup": "All Ages",
+      "totalLevels": 6,
+      "price": 20000,
+      "currency": "INR",
+      "benefits": [
+        "10x Faster Calculations",
+        "100% Mental Math",
+        "Exam Excellence",
+        "Competitive Edge",
+        "Simplified Complex Math",
+        "Ancient Wisdom"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "name": "Addition",
+          "topics": [
+            "End Numbers technique",
+            "Double Digit + Double Digit addition",
+            "Triple Digit + Triple Digit addition",
+            "Four Digit + Four Digit addition",
+            "Five Digit + Five Digit addition",
+            "Six Digit + Six Digit addition"
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Subtraction",
+          "topics": [
+            "Compliments method",
+            "Complete SUBTRACTION Concepts",
+            "All from 9, Last from 10 sutra"
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Multiplication",
+          "topics": [
+            "Multiply with 5, 25, 50 & 125",
+            "Multiplication with 9, 99, 999, 9999 & so on",
+            "Multiplication with 11, 111, 1111, 11111 & so on",
+            "Multiplication with Dot method",
+            "Criss Cross method",
+            "Vertical & Crosswise (Urdhva-Tiryak)"
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Base Method Multiplication",
+          "topics": [
+            "Base 10 multiplication",
+            "Base 100 multiplication",
+            "Base 1000 multiplication",
+            "Numbers above the base",
+            "Numbers below the base",
+            "Mixed base calculations"
+          ]
+        },
+        {
+          "level": 5,
+          "name": "Squares, Cubes & Roots",
+          "topics": [
+            "Squaring of numbers ending with 5",
+            "Squaring of 2 Digit numbers",
+            "Squaring of 3 Digit numbers",
+            "Squaring of numbers when zero is in between",
+            "Square root",
+            "Cubes",
+            "Cube root",
+            "LCM - 3 methods",
+            "HCF"
+          ]
+        },
+        {
+          "level": 6,
+          "name": "Applications & Verification",
+          "topics": [
+            "Digit Sum verification",
+            "Verification of Addition, Subtraction, Multiplication & Division",
+            "Kilos to Pounds & Pounds to Kilos conversion",
+            "Miles to Kilometres & Kms to Miles",
+            "Fractions: Addition, Subtraction, Multiplication",
+            "Percentages shortcuts",
+            "Division by 10, 100, 1000",
+            "Divisibility Rules",
+            "Count Number of Squares",
+            "Magic Square 3×3",
+            "Count Number of Rectangles"
+          ]
+        }
+      ]
+    },
     "abacus": {
       "name": "Abacus Mental Arithmetic",
       "shortName": "Abacus",
       "description": "Master the ancient art of mental calculation. Our structured 8-level program develops visualization skills and lightning-fast mental arithmetic.",
       "ageGroup": "5-14 years",
       "totalLevels": 8,
+      "methods": [
+        "Physical Abacus Tool",
+        "Visualisation / Mental Arithmetic",
+        "Finger Abacus"
+      ],
       "benefits": [
         "Lightning Fast Calculations",
         "Enhanced Concentration",
@@ -39,485 +247,116 @@
       "levels": [
         {
           "level": 1,
-          "name": "Foundation Level",
-          "subtitle": "Perfect for absolute beginners",
-          "duration": "3 months",
-          "price": 4999,
+          "name": "Foundation",
+          "price": 3000,
           "currency": "INR",
           "topics": [
-            "Introduction to the abacus and its parts",
-            "Correct finger positioning and movements",
-            "Place value understanding (units, tens)",
-            "Single digit addition (1-9)",
-            "Single digit subtraction (1-9)",
-            "Number recognition and formation",
-            "Basic combinations using small friends",
-            "Mental image formation basics"
-          ],
-          "skills": [
-            "Enhanced concentration and focus",
-            "Improved hand-eye coordination",
-            "Basic mental calculation ability",
-            "Number familiarity and confidence",
-            "Visual memory development",
-            "Listening skills improvement"
-          ],
-          "includes": [
-            "Physical Abacus kit",
-            "Workbooks and practice sheets",
-            "Weekly online practice tests",
-            "Certificate upon completion"
+            "Writing the values of the beads",
+            "Drawing the beads for the numbers",
+            "Direct Addition & Subtraction of 3 & 4 rows with single digit",
+            "Small Friend (+5)'s & (-5)'s complements for single digit",
+            "Big Friend (+10)'s & (-10)'s complements for single digit of 3 & 4 rows"
           ]
         },
         {
           "level": 2,
-          "name": "Elementary Level",
-          "subtitle": "Building speed and confidence",
-          "duration": "3 months",
-          "price": 5499,
+          "name": "Elementary",
+          "price": 3000,
           "currency": "INR",
           "topics": [
-            "Two-digit addition and subtraction",
-            "Simple friend combinations (making 5)",
-            "Big friend combinations (making 10)",
-            "Speed training techniques",
-            "Visual memory enhancement exercises",
-            "Mental abacus introduction",
-            "Double-digit number dictation",
-            "Flash card mental calculations"
-          ],
-          "skills": [
-            "Two-digit mental calculations",
-            "Improved processing speed",
-            "Enhanced concentration span",
-            "Better academic performance",
-            "Increased self-confidence",
-            "Visual thinking ability"
-          ],
-          "includes": [
-            "Advanced workbooks",
-            "Flash card set for practice",
-            "Online portal access",
-            "Monthly progress reports"
+            "Recap of (-10)'s complements of 3 rows with single & double digit",
+            "(+ Mixed Complements) with single & double digit of 3 & 4 rows",
+            "(- Mixed Complements) with single & double digit of 3 & 4 rows",
+            "(+50), (-50), (+100), (-100)'s Complements of single & double digits"
           ]
         },
         {
           "level": 3,
-          "name": "Intermediate Level",
-          "subtitle": "Mental calculation mastery",
-          "duration": "4 months",
-          "price": 5999,
+          "name": "Intermediate",
+          "price": 4000,
           "currency": "INR",
           "topics": [
-            "Three-digit addition and subtraction",
-            "Introduction to multiplication concepts",
-            "Mixed friend formulas mastery",
-            "Mental abacus visualization",
-            "Speed enhancement drills",
-            "Competition-style problem solving",
-            "Listening calculation exercises",
-            "Triple-digit mental operations"
-          ],
-          "skills": [
-            "Three-digit instant calculations",
-            "Multiplication fundamentals",
-            "Enhanced memory retention",
-            "Faster information processing",
-            "Better exam performance",
-            "Creative problem-solving"
-          ],
-          "includes": [
-            "Premium workbook series",
-            "Practice software access",
-            "Competition mock tests",
-            "Parent counseling sessions"
+            "Double digit of 3 & 4 rows with Mixed Complements",
+            "Triple digit of 2 & 3 rows with mixed complements",
+            "Visualisation of 3 rows with single digit (small friend compliments)",
+            "Visualisation of 3 & 4 rows with single digit (Mixed C)",
+            "V of 3 & 4 rows with single digit (Big friend)",
+            "Double Digit of 5 rows with Mixed C",
+            "Mental & Arithmetic or Visualisation of 3 rows (Direct Method)"
           ]
         },
         {
           "level": 4,
-          "name": "Pre-Advanced Level",
-          "subtitle": "Multiplication & Division basics",
-          "duration": "4 months",
-          "price": 6499,
+          "name": "Pre-Advanced",
+          "price": 4000,
           "currency": "INR",
           "topics": [
-            "Four-digit addition and subtraction",
-            "Multiplication by single digits (2x1, 3x1)",
-            "Introduction to division on abacus",
-            "Mental multiplication techniques",
-            "Negative number concepts",
-            "Competition preparation strategies",
-            "Speed accuracy balance training",
-            "Word problem applications"
-          ],
-          "skills": [
-            "Four-digit mental calculations",
-            "Basic multiplication mastery",
-            "Division understanding",
-            "Competition readiness",
-            "Time management skills",
-            "Accuracy under pressure"
-          ],
-          "includes": [
-            "Competition prep material",
-            "Timed practice sessions",
-            "State level mock tests",
-            "Performance analytics"
+            "Double digit of 6 to 8 rows by using Mastering of Mixed C",
+            "Triple digit of 4 rows by using Mastering of Mixed C",
+            "Visualisation of Single Digit 7 rows and double digit of 3 rows",
+            "Multiplications: Single × Single",
+            "Multiplications: Double × Single"
           ]
         },
         {
           "level": 5,
-          "name": "Advanced Level",
-          "subtitle": "Expert calculations begin",
-          "duration": "4 months",
-          "price": 6999,
+          "name": "Advanced",
+          "price": 5000,
           "currency": "INR",
           "topics": [
-            "Five-digit addition and subtraction",
-            "Advanced multiplication (3x2, 4x2)",
-            "Division mastery techniques",
-            "Decimal number operations",
-            "Mental division training",
-            "Speed championships preparation",
-            "Complex mental visualization",
-            "Real-world math applications"
-          ],
-          "skills": [
-            "Five-digit instant math",
-            "Complete multiplication mastery",
-            "Division expertise",
-            "Decimal handling ability",
-            "National competition ready",
-            "Leadership qualities"
-          ],
-          "includes": [
-            "National competition entry",
-            "Advanced software tools",
-            "Mentor guidance sessions",
-            "Achievement certificates"
+            "Double digit of 6 to 9 rows by using Mastering of Mixed C",
+            "4 digits of 4 rows by using Mastering of Mixed C",
+            "V of 9 to 10 rows of Single digit and 4 rows of double digit",
+            "Multiplication: 2 digits with 1 digit",
+            "Multiplication: 3 digit with 1 digit",
+            "Divisions: 2D by 1D",
+            "Divisions: 3D by 1D"
           ]
         },
         {
           "level": 6,
-          "name": "Expert Level",
-          "subtitle": "Lightning speed calculations",
-          "duration": "4 months",
-          "price": 7499,
+          "name": "Expert",
+          "price": 5000,
           "currency": "INR",
           "topics": [
-            "Six+ digit complex operations",
-            "Square root calculations",
-            "Advanced multiplication (4x3, 5x3)",
-            "Complex word problems",
-            "Speed championship techniques",
-            "Percentage calculations",
-            "Fraction operations",
-            "Memory palace techniques"
-          ],
-          "skills": [
-            "Lightning-fast calculations",
-            "Square root mastery",
-            "Complex problem solving",
-            "National level expertise",
-            "Teaching junior students",
-            "Public speaking confidence"
-          ],
-          "includes": [
-            "National championship support",
-            "Expert mentorship",
-            "Media & showcase events",
-            "Expert certification"
+            "12 rows of M numbers by using M.C",
+            "4 Digits of 6 to 7 rows by using mastering of M.C",
+            "V of 6 to 8 rows with 2 digits",
+            "Multiplications: 4D × 1D",
+            "Multiplications: 2D × 2D",
+            "Divisions: 4D by 1D",
+            "Divisions: 5D by 1D",
+            "Divisions: 4D by 2D"
           ]
         },
         {
           "level": 7,
-          "name": "Master Level",
-          "subtitle": "International competition prep",
-          "duration": "5 months",
-          "price": 7999,
+          "name": "Master",
+          "price": 6000,
           "currency": "INR",
           "topics": [
-            "Advanced root calculations",
-            "Cube and cube root operations",
-            "Complex percentage problems",
-            "Fraction mastery",
-            "Real-world financial math",
-            "International standard techniques",
-            "Speed under extreme pressure",
-            "Teaching methodology basics"
-          ],
-          "skills": [
-            "Master-level calculations",
-            "Real-world math application",
-            "International competition ready",
-            "Junior mentor capability",
-            "Exceptional memory skills",
-            "Stage performance ability"
-          ],
-          "includes": [
-            "International competition prep",
-            "Master trainer sessions",
-            "Showcase opportunities",
-            "Master certification"
+            "Mixed numbers of 15 rows by using Master of mixed C",
+            "5D of 7 rows by using mastering of M",
+            "Decimals of 3 digits by using M.C",
+            "V of 8 to 10 rows with 2D by using mastering of MC",
+            "Multiplications: 3D × 2D",
+            "Divisions: 2D by 2D",
+            "Divisions: 3D by 3D",
+            "Divisions: 4D by 2D"
           ]
         },
         {
           "level": 8,
-          "name": "Grand Master Level",
-          "subtitle": "Ultimate achievement",
-          "duration": "6 months",
-          "price": 8999,
+          "name": "Grand Master",
+          "price": 6000,
           "currency": "INR",
           "topics": [
-            "Complete operation mastery",
-            "Instant calculations of any complexity",
-            "All advanced root techniques",
-            "Teaching methodology certification",
-            "World championship strategies",
-            "Mental math demonstrations",
-            "Custom technique development",
-            "Research-level mathematics"
-          ],
-          "skills": [
-            "Complete abacus mastery",
-            "Teaching certification",
-            "World-class performance",
-            "Create your own methods",
-            "Brand ambassador potential",
-            "Career opportunity access"
-          ],
-          "includes": [
-            "World championship support",
-            "Teacher training certificate",
-            "Franchise opportunity info",
-            "Grand Master certification"
-          ]
-        }
-      ]
-    },
-    "vedicMath": {
-      "name": "Vedic Mathematics",
-      "shortName": "Vedic Math",
-      "description": "Discover ancient Indian mathematical techniques that simplify complex calculations. Perfect for students preparing for competitive exams.",
-      "ageGroup": "10+ years",
-      "totalLevels": 6,
-      "benefits": [
-        "10x Faster Calculations",
-        "100% Mental Math",
-        "Exam Excellence",
-        "Competitive Edge",
-        "Simplified Complex Math",
-        "Ancient Wisdom"
-      ],
-      "sutras": [
-        "Ekadhikena Purvena",
-        "Nikhilam Sutra",
-        "Urdhva-Tiryak",
-        "Paravartya Yojayet",
-        "Shunyam Samya",
-        "Anurupye Shunyam",
-        "Sankalana Vyavakalanabhyam",
-        "Puranapuranabhyam",
-        "Chalana-Kalanabhyam",
-        "Yavadunam",
-        "Vyashtisamanstih",
-        "Shesanyankena",
-        "Sopantyadvayamantyam",
-        "Ekanyunena Purvena",
-        "Gunitasamuchyah",
-        "Gunakasamuchyah"
-      ],
-      "levels": [
-        {
-          "level": 1,
-          "name": "Foundation Level",
-          "subtitle": "Introduction to Vedic Sutras",
-          "duration": "2 months",
-          "price": 3999,
-          "currency": "INR",
-          "topics": [
-            "Introduction to Vedic Mathematics history",
-            "Nikhilam Sutra (all from 9, last from 10)",
-            "Fast multiplication near base 10, 100",
-            "Multiplication of numbers near each other",
-            "Quick addition and subtraction tricks",
-            "Number patterns and relationships",
-            "Complement method for subtraction",
-            "Mental math warm-up exercises"
-          ],
-          "skills": [
-            "Understanding of Vedic principles",
-            "2-digit instant multiplication",
-            "Mental calculation confidence",
-            "Pattern recognition ability",
-            "Quick thinking skills",
-            "Math anxiety reduction"
-          ],
-          "includes": [
-            "Comprehensive course workbook",
-            "Practice question bank (500+ problems)",
-            "Video tutorials access",
-            "Certificate upon completion"
-          ]
-        },
-        {
-          "level": 2,
-          "name": "Intermediate Level",
-          "subtitle": "Advanced multiplication & division",
-          "duration": "3 months",
-          "price": 4999,
-          "currency": "INR",
-          "topics": [
-            "Urdhva-Tiryak Sutra (vertically & crosswise)",
-            "General multiplication of any numbers",
-            "Squaring numbers ending in 5",
-            "Squaring numbers near 50, 100, etc.",
-            "Division by 9 and its multiples",
-            "Division using Nikhilam method",
-            "Cube calculations",
-            "Finding cube roots mentally"
-          ],
-          "skills": [
-            "3-digit multiplication mastery",
-            "Perfect square calculations",
-            "Fast division ability",
-            "Cube calculation skills",
-            "Enhanced mental math speed",
-            "Problem-solving confidence"
-          ],
-          "includes": [
-            "Advanced workbook with solutions",
-            "1000+ practice problems",
-            "Weekly online tests",
-            "Doubt clearing sessions"
-          ]
-        },
-        {
-          "level": 3,
-          "name": "Advanced Level",
-          "subtitle": "Complete Sutra mastery",
-          "duration": "3 months",
-          "price": 5999,
-          "currency": "INR",
-          "topics": [
-            "All 16 Vedic Sutras in depth",
-            "All 13 Sub-Sutras application",
-            "Fraction operations using Vedic methods",
-            "Decimal calculations shortcuts",
-            "Percentage calculation tricks",
-            "Ratio and proportion shortcuts",
-            "HCF and LCM Vedic methods",
-            "Algebraic equation shortcuts"
-          ],
-          "skills": [
-            "Complete sutra mastery",
-            "Fraction & decimal expertise",
-            "Algebra shortcut knowledge",
-            "School exam excellence",
-            "Mental calculation speed",
-            "Analytical thinking"
-          ],
-          "includes": [
-            "Complete sutra reference guide",
-            "School exam question banks",
-            "Video library access",
-            "Monthly assessments"
-          ]
-        },
-        {
-          "level": 4,
-          "name": "Expert Level",
-          "subtitle": "Higher mathematics applications",
-          "duration": "4 months",
-          "price": 6999,
-          "currency": "INR",
-          "topics": [
-            "Quadratic equation instant solutions",
-            "Simultaneous equations Vedic method",
-            "Geometry measurement shortcuts",
-            "Trigonometry value calculations",
-            "Coordinate geometry tricks",
-            "Polynomial factorization",
-            "Series and sequences shortcuts",
-            "Logarithm calculation methods"
-          ],
-          "skills": [
-            "Equation solving mastery",
-            "Geometry shortcuts knowledge",
-            "Trigonometry speed skills",
-            "Board exam preparation",
-            "Competitive exam readiness",
-            "Advanced problem-solving"
-          ],
-          "includes": [
-            "Board exam preparation kit",
-            "Previous year question analysis",
-            "One-on-one mentorship",
-            "Competitive exam samples"
-          ]
-        },
-        {
-          "level": 5,
-          "name": "Master Level",
-          "subtitle": "Competitive exam excellence",
-          "duration": "4 months",
-          "price": 7999,
-          "currency": "INR",
-          "topics": [
-            "Calculus introduction using Vedic methods",
-            "Differentiation shortcuts",
-            "Integration Vedic techniques",
-            "Complex number calculations",
-            "Competition mathematics strategies",
-            "IIT-JEE level problem solving",
-            "Olympiad preparation techniques",
-            "Speed problem solving under pressure"
-          ],
-          "skills": [
-            "Calculus fundamentals",
-            "JEE/NEET math preparation",
-            "Olympiad problem solving",
-            "Time management in exams",
-            "Accuracy under pressure",
-            "Strategic approach to tests"
-          ],
-          "includes": [
-            "JEE/NEET math shortcuts guide",
-            "Olympiad problem collections",
-            "Mock test series",
-            "Personal progress tracking"
-          ]
-        },
-        {
-          "level": 6,
-          "name": "Grand Master Level",
-          "subtitle": "Complete mastery & teaching",
-          "duration": "5 months",
-          "price": 8999,
-          "currency": "INR",
-          "topics": [
-            "Advanced calculus applications",
-            "Integration mastery shortcuts",
-            "Higher mathematics Vedic techniques",
-            "Research-level problem solving",
-            "Creating new shortcut methods",
-            "Teaching methodology training",
-            "Workshop and seminar conduct",
-            "Demonstration and presentation skills"
-          ],
-          "skills": [
-            "Complete Vedic math mastery",
-            "Teaching certification",
-            "Research capability",
-            "Public demonstration ability",
-            "Workshop conducting skills",
-            "Career opportunity access"
-          ],
-          "includes": [
-            "Vedic Math Teacher certification",
-            "Teaching resource materials",
-            "Career guidance support",
-            "Alumni network access"
+            "Mixed nos of 15 rows by using mastering of MC",
+            "6D of 9 rows by using Mastering of MC",
+            "Decimals by using mastering of MC",
+            "3D of 10 rows decimal operations",
+            "4D of 10 rows decimal operations",
+            "Multiplications: 3D with 2D (advanced)"
           ]
         }
       ]
@@ -553,7 +392,7 @@
     },
     {
       "question": "How long does it take to complete the full program?",
-      "answer": "The complete Abacus program (8 levels) takes approximately 3-4 years with regular practice. Vedic Math (6 levels) can be completed in 2-2.5 years. The duration depends on the student's dedication and practice."
+      "answer": "The complete Abacus program (8 levels) takes approximately 3-4 years with regular practice. Vedic Math Basic can be completed in about 3 months per level, while Vedic Math Advance is a comprehensive course covering all 6 levels."
     },
     {
       "question": "Do you offer online classes?",
@@ -569,4 +408,3 @@
     }
   ]
 }
-

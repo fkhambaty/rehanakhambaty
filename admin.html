@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         .admin-wrap { min-height: 100vh; background: var(--bg-cream); padding: 120px 24px 60px; }
-        .admin-card { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); padding: 36px; }
+        .admin-card { max-width: 1000px; margin: 0 auto; background: #fff; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); padding: 36px; }
         .admin-header { display:flex; align-items:center; gap:12px; margin-bottom: 20px; }
         .admin-header i { color: var(--primary); font-size:1.4rem; }
         .pin-input { width: 260px; padding: 14px 16px; border:2px solid #eee; border-radius: 12px; font-size: 1rem; }
@@ -19,18 +19,20 @@
         .pin-btn { padding: 12px 18px; border-radius: 10px; border:none; cursor:pointer; font-weight:600; }
         .pin-btn.primary { background: var(--gradient-primary); color:#fff; }
         .pin-error { color:#e74c3c; font-size:0.95rem; margin-top: 10px; display:none; }
-        .rates-grid { display:grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+        .rates-grid { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
         .rates-block { border:1px solid #f0f0f0; border-radius: 16px; padding: 20px; }
-        .rates-block h3 { font-size:1.1rem; margin-bottom: 12px; }
-        .rate-row { display:grid; grid-template-columns: 1fr 140px; align-items:center; gap: 12px; padding: 8px 0; border-bottom:1px dashed #eee; }
+        .rates-block h3 { font-size:1.1rem; margin-bottom: 12px; color: var(--primary); }
+        .rates-block.vedic-basic h3 { color: #2E7D32; }
+        .rates-block.vedic-advance h3 { color: var(--accent-dark); }
+        .rate-row { display:grid; grid-template-columns: 1fr 120px; align-items:center; gap: 12px; padding: 8px 0; border-bottom:1px dashed #eee; }
         .rate-row:last-child { border-bottom:none; }
-        .rate-row label { color: var(--text-medium); font-weight:600; }
+        .rate-row label { color: var(--text-medium); font-weight:600; font-size: 0.9rem; }
         .rate-input { width: 100%; padding: 10px 12px; border:2px solid #eee; border-radius: 10px; font-size:0.95rem; }
         .admin-actions { display:flex; gap:12px; margin-top: 20px; }
         .admin-note { margin-top: 10px; color: var(--text-light); font-size: 0.9rem; }
         .success-banner { display:none; margin-top:16px; padding: 12px 14px; background:#e8f7ef; color:#1e7e34; border-radius:10px; font-weight:600; }
         .danger { background:#fbeaea; color:#a33; }
-        @media (max-width: 768px) { .rates-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 900px) { .rates-grid { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -45,9 +47,9 @@
             </div>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html">Home</a></li>
+                <li><a href="vedic-math-basic.html">Vedic Basic</a></li>
+                <li><a href="vedic-math-advance.html">Vedic Advance</a></li>
                 <li><a href="abacus.html">Abacus</a></li>
-                <li><a href="vedic-math.html">Vedic Math</a></li>
-                <li><a href="students.html">For Students</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -70,13 +72,69 @@
             <div class="admin-header"><i class="fas fa-sliders-h"></i><h2>Course Rates</h2></div>
             <p style="color: var(--text-light); margin-bottom: 16px;">Update course fees. Changes are saved locally and applied across the site in this browser.</p>
             <div class="rates-grid">
-                <div class="rates-block">
-                    <h3>Abacus (Levels 1-8)</h3>
-                    <div id="abacusRates"></div>
+                <div class="rates-block vedic-basic">
+                    <h3><i class="fas fa-seedling"></i> Vedic Math Basic</h3>
+                    <div id="vedicBasicRates">
+                        <div class="rate-row">
+                            <label>Grade 4 & 5</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="vedicBasic_1" value="5000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Grade 6 & 7</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="vedicBasic_2" value="5000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Grade 8 & Above</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="vedicBasic_3" value="5000">
+                        </div>
+                    </div>
+                </div>
+                <div class="rates-block vedic-advance">
+                    <h3><i class="fas fa-brain"></i> Vedic Math Advance</h3>
+                    <div id="vedicAdvanceRates">
+                        <div class="rate-row">
+                            <label>Complete Course (6 Levels)</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="vedicAdvance" value="20000">
+                        </div>
+                    </div>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 12px;"><i class="fas fa-info-circle"></i> Single fee for all 6 levels</p>
                 </div>
                 <div class="rates-block">
-                    <h3>Vedic Math (Levels 1-6)</h3>
-                    <div id="vedicRates"></div>
+                    <h3><i class="fas fa-calculator"></i> Abacus (8 Levels)</h3>
+                    <div id="abacusRates">
+                        <div class="rate-row">
+                            <label>Level 1</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_1" value="3000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Level 2</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_2" value="3000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Level 3</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_3" value="4000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Level 4</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_4" value="4000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Level 5</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_5" value="5000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Level 6</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_6" value="5000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Level 7</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_7" value="6000">
+                        </div>
+                        <div class="rate-row">
+                            <label>Level 8</label>
+                            <input class="rate-input" type="number" min="0" step="1" id="abacus_8" value="6000">
+                        </div>
+                    </div>
                 </div>
             </div>
             <div class="admin-actions">
@@ -84,7 +142,7 @@
                 <button class="pin-btn danger" id="clearRates"><i class="fas fa-trash"></i> Clear Overrides</button>
             </div>
             <div class="success-banner" id="saveBanner"><i class="fas fa-check-circle"></i> Rates saved. Refresh any open course pages to see updates.</div>
-            <div class="admin-note"><i class="fas fa-info-circle"></i> Tip: After saving, go to Abacus/Vedic pages to confirm prices.</div>
+            <div class="admin-note"><i class="fas fa-info-circle"></i> Tip: After saving, go to course pages to confirm prices.</div>
         </div>
     </div>
 
@@ -102,55 +160,62 @@
             });
         }
 
-        async function loadBaseData() {
-            try {
-                const res = await fetch('api/courses.json', { cache: 'no-store' });
-                if (res.ok) return await res.json();
-            } catch (e) {}
-            return window.getInstituteCourseData ? window.getInstituteCourseData() : null;
+        function loadOverrides() {
+            return JSON.parse(localStorage.getItem('rk_rates') || '{}');
         }
 
-        function buildRatesUI(data) {
-            const overrides = JSON.parse(localStorage.getItem('rk_rates') || '{}');
-            const abEl = document.getElementById('abacusRates');
-            const vdEl = document.getElementById('vedicRates');
-            abEl.innerHTML = '';
-            vdEl.innerHTML = '';
-
-            data.courses.abacus.levels.forEach((lvl, idx) => {
-                const i = idx + 1;
-                const val = overrides.abacus && overrides.abacus[i] != null ? overrides.abacus[i] : lvl.price;
-                const row = document.createElement('div');
-                row.className = 'rate-row';
-                row.innerHTML = `<label>Level ${i} — ${lvl.name}</label><input class="rate-input" type="number" min="0" step="1" id="abacus_${i}" value="${val}">`;
-                abEl.appendChild(row);
-            });
-            data.courses.vedicMath.levels.forEach((lvl, idx) => {
-                const i = idx + 1;
-                const val = overrides.vedic && overrides.vedic[i] != null ? overrides.vedic[i] : lvl.price;
-                const row = document.createElement('div');
-                row.className = 'rate-row';
-                row.innerHTML = `<label>Level ${i} — ${lvl.name}</label><input class="rate-input" type="number" min="0" step="1" id="vedic_${i}" value="${val}">`;
-                vdEl.appendChild(row);
-            });
+        function applyOverridesToUI() {
+            const overrides = loadOverrides();
+            
+            // Vedic Basic
+            if (overrides.vedicBasic) {
+                if (overrides.vedicBasic[1] != null) document.getElementById('vedicBasic_1').value = overrides.vedicBasic[1];
+                if (overrides.vedicBasic[2] != null) document.getElementById('vedicBasic_2').value = overrides.vedicBasic[2];
+                if (overrides.vedicBasic[3] != null) document.getElementById('vedicBasic_3').value = overrides.vedicBasic[3];
+            }
+            
+            // Vedic Advance
+            if (overrides.vedicAdvance != null) {
+                document.getElementById('vedicAdvance').value = overrides.vedicAdvance;
+            }
+            
+            // Abacus
+            if (overrides.abacus) {
+                for (let i = 1; i <= 8; i++) {
+                    if (overrides.abacus[i] != null) {
+                        document.getElementById('abacus_' + i).value = overrides.abacus[i];
+                    }
+                }
+            }
         }
 
-        function saveRatesFromUI(data) {
-            const out = { abacus: {}, vedic: {} };
-            data.courses.abacus.levels.forEach((lvl, idx) => {
-                const i = idx + 1;
-                const v = parseInt(document.getElementById(`abacus_${i}`).value, 10);
+        function saveRatesFromUI() {
+            const out = { 
+                vedicBasic: {}, 
+                vedicAdvance: null,
+                abacus: {} 
+            };
+            
+            // Vedic Basic
+            for (let i = 1; i <= 3; i++) {
+                const v = parseInt(document.getElementById('vedicBasic_' + i).value, 10);
+                if (!isNaN(v)) out.vedicBasic[i] = v;
+            }
+            
+            // Vedic Advance
+            const vAdv = parseInt(document.getElementById('vedicAdvance').value, 10);
+            if (!isNaN(vAdv)) out.vedicAdvance = vAdv;
+            
+            // Abacus
+            for (let i = 1; i <= 8; i++) {
+                const v = parseInt(document.getElementById('abacus_' + i).value, 10);
                 if (!isNaN(v)) out.abacus[i] = v;
-            });
-            data.courses.vedicMath.levels.forEach((lvl, idx) => {
-                const i = idx + 1;
-                const v = parseInt(document.getElementById(`vedic_${i}`).value, 10);
-                if (!isNaN(v)) out.vedic[i] = v;
-            });
+            }
+            
             localStorage.setItem('rk_rates', JSON.stringify(out));
         }
 
-        (async function initAdmin(){
+        (function initAdmin(){
             const pinInput = document.getElementById('pinInput');
             const pinSubmit = document.getElementById('pinSubmit');
             const pinError = document.getElementById('pinError');
@@ -160,14 +225,12 @@
             maskInputToDigits(pinInput);
 
             const authed = sessionStorage.getItem('rk_admin') === '1';
-            let data = await loadBaseData();
-            if (!data) return;
 
             function unlock() {
                 pinCard.style.display = 'none';
                 ratesCard.style.display = '';
                 sessionStorage.setItem('rk_admin', '1');
-                buildRatesUI(data);
+                applyOverridesToUI();
             }
 
             if (authed) unlock();
@@ -181,19 +244,39 @@
                     setTimeout(()=> pinError.style.display = 'none', 2000);
                 }
             });
+            
+            pinInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') pinSubmit.click();
+            });
 
             document.getElementById('saveRates').addEventListener('click', () => {
-                saveRatesFromUI(data);
+                saveRatesFromUI();
                 document.getElementById('saveBanner').style.display = 'block';
                 setTimeout(()=>{ document.getElementById('saveBanner').style.display = 'none'; }, 2500);
             });
 
             document.getElementById('clearRates').addEventListener('click', () => {
                 localStorage.removeItem('rk_rates');
-                buildRatesUI(data);
-                document.getElementById('saveBanner').textContent = 'Overrides cleared. Defaults restored.';
+                // Reset to defaults
+                document.getElementById('vedicBasic_1').value = 5000;
+                document.getElementById('vedicBasic_2').value = 5000;
+                document.getElementById('vedicBasic_3').value = 5000;
+                document.getElementById('vedicAdvance').value = 20000;
+                document.getElementById('abacus_1').value = 3000;
+                document.getElementById('abacus_2').value = 3000;
+                document.getElementById('abacus_3').value = 4000;
+                document.getElementById('abacus_4').value = 4000;
+                document.getElementById('abacus_5').value = 5000;
+                document.getElementById('abacus_6').value = 5000;
+                document.getElementById('abacus_7').value = 6000;
+                document.getElementById('abacus_8').value = 6000;
+                
+                document.getElementById('saveBanner').innerHTML = '<i class="fas fa-check-circle"></i> Overrides cleared. Defaults restored.';
                 document.getElementById('saveBanner').style.display = 'block';
-                setTimeout(()=>{ document.getElementById('saveBanner').style.display = 'none'; document.getElementById('saveBanner').textContent = 'Rates saved. Refresh any open course pages to see updates.'; }, 2500);
+                setTimeout(()=>{ 
+                    document.getElementById('saveBanner').style.display = 'none'; 
+                    document.getElementById('saveBanner').innerHTML = '<i class="fas fa-check-circle"></i> Rates saved. Refresh any open course pages to see updates.';
+                }, 2500);
             });
         })();
     </script>

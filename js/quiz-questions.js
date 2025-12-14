@@ -342,3 +342,4 @@
   window.getQuizTitle = getQuizTitle;
   window.generateQuizQuestions = generateQuizQuestions;
 })();
+

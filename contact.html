@@ -25,9 +25,9 @@
             </div>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html">Home</a></li>
+                <li><a href="vedic-math-basic.html">Vedic Basic</a></li>
+                <li><a href="vedic-math-advance.html">Vedic Advance</a></li>
                 <li><a href="abacus.html">Abacus</a></li>
-                <li><a href="vedic-math.html">Vedic Math</a></li>
-                <li><a href="students.html">For Students</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="contact.html" class="active">Contact</a></li>
             </ul>
@@ -105,12 +105,14 @@
                     <p style="color: var(--text-light); margin-bottom: 32px;">Fill out the form below and we'll get back to you within 24 hours.</p>
                     
                     <!-- Form using FormSubmit service to send emails -->
+                    <!-- NOTE: First submission requires email confirmation. Form only works when hosted online, not from local files -->
                     <form id="contactForm" action="https://formsubmit.co/rehankhambaty@gmail.com" method="POST">
                         <!-- FormSubmit Configuration -->
                         <input type="hidden" name="_subject" value="New Demo Class Request - Rehana Khambaty">
                         <input type="hidden" name="_captcha" value="false">
                         <input type="hidden" name="_template" value="table">
-                        <input type="hidden" name="_next" value="thankyou.html">
+                        <input type="hidden" name="_autoresponse" value="Thank you for your interest in Rehana Khambaty's Abacus & Vedic Math courses! We will contact you within 24 hours to schedule your free demo class.">
+                        <input type="hidden" name="_next" value="https://fkhambaty.github.io/rehanakhambaty/thankyou.html">
                         
                         <div class="form-row">
                             <div class="form-group">
@@ -149,9 +151,10 @@
                                 <label for="course">Interested Course *</label>
                                 <select id="course" name="Interested Course" required>
                                     <option value="">Select course</option>
+                                    <option value="Vedic Math Basic">Vedic Math Basic</option>
+                                    <option value="Vedic Math Advance">Vedic Math Advance</option>
                                     <option value="Abacus Program">Abacus Program</option>
-                                    <option value="Vedic Mathematics">Vedic Mathematics</option>
-                                    <option value="Both Programs">Both Programs</option>
+                                    <option value="Multiple Programs">Multiple Programs</option>
                                 </select>
                             </div>
                         </div>
@@ -273,20 +276,19 @@
                     <h4>Quick Links</h4>
                     <ul>
                         <li><a href="index.html">Home</a></li>
+                        <li><a href="vedic-math-basic.html">Vedic Math Basic</a></li>
+                        <li><a href="vedic-math-advance.html">Vedic Math Advance</a></li>
                         <li><a href="abacus.html">Abacus Program</a></li>
-                        <li><a href="vedic-math.html">Vedic Math</a></li>
-                        <li><a href="about.html">About Us</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
                     <h4>Programs</h4>
                     <ul>
-                        <li><a href="abacus.html#foundation">Abacus Foundation</a></li>
-                        <li><a href="abacus.html#intermediate">Abacus Intermediate</a></li>
-                        <li><a href="abacus.html#advanced">Abacus Advanced</a></li>
-                        <li><a href="vedic-math.html#beginner">Vedic Math Basics</a></li>
-                        <li><a href="vedic-math.html#advanced">Advanced Vedic Math</a></li>
+                        <li><a href="vedic-math-basic.html#grade4-5">Vedic Basic (Grade 4-5)</a></li>
+                        <li><a href="vedic-math-basic.html#grade6-7">Vedic Basic (Grade 6-7)</a></li>
+                        <li><a href="vedic-math-advance.html">Vedic Math Advance</a></li>
+                        <li><a href="abacus.html#level1">Abacus Levels</a></li>
                     </ul>
                 </div>
                 <div class="footer-contact">

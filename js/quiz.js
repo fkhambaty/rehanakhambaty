@@ -209,3 +209,4 @@
   const pageHeader = document.getElementById('quizTitleHeader');
   if (pageHeader) pageHeader.textContent = quizTitle;
 })();
+
